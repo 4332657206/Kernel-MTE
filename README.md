@@ -6,6 +6,8 @@ This repository contains the artifact for *Exploiting Android Kernel under MTE p
 
 A demonstration video of the stack-based overflow exploit is available here:
 
+https://github.com/user-attachments/assets/6893428c-6645-47f5-a45b-e1c2996ee385
+
 ## Overview
 
 This artifact contains three main components:
