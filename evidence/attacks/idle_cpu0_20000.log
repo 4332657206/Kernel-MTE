@@ -1,0 +1,629 @@
+start_ns=205248593075 end_ns=205248606462 notify->complete=   13.387 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=205249369158 end_ns=205249389137 notify->complete=   19.979 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=205249405168 end_ns=205249418149 notify->complete=   12.981 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=205249432797 end_ns=205249446306 notify->complete=   13.509 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=205413645810 end_ns=205413675269 notify->complete=   29.459 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=205413701230 end_ns=205413713274 notify->complete=   12.044 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=205413728492 end_ns=205413742001 notify->complete=   13.509 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  205.590090] roguard: t_check seq=5151 src=local_all range=[0x0-0x0) ts_ns=205264222633 delta_from_flush_ns=24797730
+[  205.601348] roguard: t_flush seq=5152 src=local_all range=[0x0-0x0) ts_ns=205275478451 debounce_ms=10
+[  205.612063] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  205.613854] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  205.623573] roguard: t_check seq=5152 src=local_all range=[0x0-0x0) ts_ns=205297706072 delta_from_flush_ns=22227621
+[  205.624736] roguard: t_flush seq=5153 src=local_all range=[0x0-0x0) ts_ns=205298867449 debounce_ms=10
+[  205.634778] [ex] replay: pte_write ts_ns=205308910580 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  205.662065] roguard: t_check seq=5153 src=local_all range=[0x0-0x0) ts_ns=205336196143 delta_from_flush_ns=37328694
+[  205.667009] roguard: t_flush seq=5154 src=local_all range=[0x0-0x0) ts_ns=205341139421 debounce_ms=10
+[  205.667382] roguard: t_flush seq=5155 src=local_all range=[0x0-0x0) ts_ns=205341512957 debounce_ms=10
+[  205.672285] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  205.681813] [ex] replay: target_write ts_ns=205355945655 cpu=0 target=0xffffffc009568ac5 len=8 data=DEADBEEF
+[  205.691598] roguard: t_check seq=5155 src=local_all range=[0x0-0x0) ts_ns=205365730689 delta_from_flush_ns=24217732
+[  205.700617] [ex] replay: pte_restore ts_ns=205374750790 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  206.972333] google_battery: MSC_TTF: est:747(12min), max_ratio:435 [0:0,0,0][1:0,0,0][2:2,514,367]
+[  206.995642] healthd: battery l=98 v=4416 t=35.1 h=2 st=2 c=396875 fc=4502000 cc=16 chg=u
+---
+start_ns=384000009300 end_ns=384000032087 notify->complete=   22.787 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=384000059715 end_ns=384000084577 notify->complete=   24.862 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=384003488467 end_ns=384003510928 notify->complete=   22.461 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=384003523542 end_ns=384003536848 notify->complete=   13.306 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=384003551781 end_ns=384003564232 notify->complete=   12.451 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=384008965681 end_ns=384008995832 notify->complete=   30.151 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=384009008649 end_ns=384009020938 notify->complete=   12.289 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=384009038394 end_ns=384009051496 notify->complete=   13.102 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  384.322653] roguard: t_flush seq=5537 src=local_all range=[0x0-0x0) ts_ns=383996782901 debounce_ms=10
+[  384.335374] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  384.338066] roguard: t_check seq=5537 src=local_all range=[0x0-0x0) ts_ns=384012199160 delta_from_flush_ns=15416259
+[  384.338141] roguard: t_flush seq=5538 src=local_all range=[0x0-0x0) ts_ns=384012273013 debounce_ms=10
+[  384.344833] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  384.355676] roguard: t_check seq=5538 src=local_all range=[0x0-0x0) ts_ns=384029809064 delta_from_flush_ns=17536051
+[  384.365547] [ex] replay: pte_write ts_ns=384039680524 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  384.366763] roguard: t_flush seq=5539 src=local_all range=[0x0-0x0) ts_ns=384040894636 debounce_ms=10
+[  384.374769] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  384.386009] roguard: t_check seq=5539 src=local_all range=[0x0-0x0) ts_ns=384060142479 delta_from_flush_ns=19247843
+[  384.423336] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  384.441598] Mem abort info:
+[  384.441608] ESR = 0x000000009600004e
+[  384.441614] EC = 0x25: DABT (current EL), IL = 32 bits
+[  384.441627] SET = 0, FnV = 0
+[  384.441632] EA = 0, S1PTW = 0
+[  384.441638] FSC = 0x0e: level 2 permission fault
+[  384.441646] Data abort info:
+[  384.441650] ISV = 0, ISS = 0x0000004e
+[  384.485905] CM = 0, WnR = 1
+[  384.489356] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  384.496826] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=324752539830 end_ns=324753399205 notify->complete=  859.375 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=324753427892 end_ns=324753453242 notify->complete=   25.350 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=324753480097 end_ns=324753504918 notify->complete=   24.821 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  325.098626] roguard: t_flush seq=8131 src=local_all range=[0x0-0x0) ts_ns=324772933263 debounce_ms=10
+[  325.113457] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  325.114346] roguard: t_check seq=8131 src=local_all range=[0x0-0x0) ts_ns=324788654902 delta_from_flush_ns=15721639
+[  325.114380] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  325.125243] [ex] replay: pte_write ts_ns=324799552159 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  325.126444] roguard: t_flush seq=8132 src=local_all range=[0x0-0x0) ts_ns=324800751622 debounce_ms=10
+[  325.126464] roguard: t_flush seq=8133 src=local_all range=[0x0-0x0) ts_ns=324800771194 debounce_ms=10
+[  325.126479] roguard: t_flush seq=8134 src=local_all range=[0x0-0x0) ts_ns=324800786372 debounce_ms=10
+[  325.141866] roguard: t_check seq=8134 src=local_all range=[0x0-0x0) ts_ns=324816175206 delta_from_flush_ns=15388834
+[  325.141907] roguard: t_flush seq=8135 src=local_all range=[0x0-0x0) ts_ns=324816215001 debounce_ms=10
+[  325.161876] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  325.170768] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  325.181791] Mem abort info:
+[  325.181798] ESR = 0x000000009600004e
+[  325.181811] EC = 0x25: DABT (current EL), IL = 32 bits
+[  325.191668] roguard: t_check seq=8135 src=local_all range=[0x0-0x0) ts_ns=324865977045 delta_from_flush_ns=49762044
+[  325.201374] SET = 0, FnV = 0
+[  325.248387] EA = 0, S1PTW = 0
+[  325.252211] FSC = 0x0e: level 2 permission fault
+[  325.257651] Data abort info:
+[  325.261121] ISV = 0, ISS = 0x0000004e
+[  325.265626] CM = 0, WnR = 1
+[  325.269292] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  325.276696] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=249560453327 end_ns=249560476886 notify->complete=   23.559 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249560514362 end_ns=249560539305 notify->complete=   24.943 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249572380613 end_ns=249572422646 notify->complete=   42.033 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249572441120 end_ns=249572464191 notify->complete=   23.071 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249572491779 end_ns=249572515013 notify->complete=   23.234 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249573439858 end_ns=249573476683 notify->complete=   36.825 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249573506224 end_ns=249573530678 notify->complete=   24.454 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249573558714 end_ns=249573584634 notify->complete=   25.920 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249576393268 end_ns=249576429726 notify->complete=   36.458 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249576458657 end_ns=249576482176 notify->complete=   23.519 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=249576510049 end_ns=249576534910 notify->complete=   24.861 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  249.891260] roguard: t_flush seq=6558 src=local_all range=[0x0-0x0) ts_ns=249565530394 debounce_ms=10
+[  249.910189] roguard: t_check seq=6558 src=local_all range=[0x0-0x0) ts_ns=249584458820 delta_from_flush_ns=18928426
+[  249.912307] roguard: t_flush seq=6559 src=local_all range=[0x0-0x0) ts_ns=249586578815 debounce_ms=10
+[  249.927150] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  249.927976] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  249.929918] roguard: t_check seq=6559 src=local_all range=[0x0-0x0) ts_ns=249604190509 delta_from_flush_ns=17611694
+[  249.933316] [ex] replay: pte_write ts_ns=249607589191 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  249.934609] roguard: t_flush seq=6560 src=local_all range=[0x0-0x0) ts_ns=249608879515 debounce_ms=10
+[  249.944733] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  249.979113] roguard: t_check seq=6560 src=local_all range=[0x0-0x0) ts_ns=249653386229 delta_from_flush_ns=44506714
+[  249.981541] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  249.999926] Mem abort info:
+[  250.012632] ESR = 0x000000009600004e
+[  250.016860] EC = 0x25: DABT (current EL), IL = 32 bits
+[  250.022900] SET = 0, FnV = 0
+[  250.026584] EA = 0, S1PTW = 0
+[  250.030469] FSC = 0x0e: level 2 permission fault
+[  250.035904] Data abort info:
+[  250.039512] ISV = 0, ISS = 0x0000004e
+[  250.043977] CM = 0, WnR = 1
+[  250.047672] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  250.054994] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=530116395521 end_ns=530116408786 notify->complete=   13.265 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530225725599 end_ns=530226603976 notify->complete=  878.377 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530226628431 end_ns=530226651543 notify->complete=   23.112 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530226678073 end_ns=530226702935 notify->complete=   24.862 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530232258111 end_ns=530232291354 notify->complete=   33.243 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530232318210 end_ns=530232340793 notify->complete=   22.583 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530232367160 end_ns=530232391696 notify->complete=   24.536 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530234991184 end_ns=530235026014 notify->complete=   34.830 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530235052829 end_ns=530235076958 notify->complete=   24.129 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530235105523 end_ns=530235130384 notify->complete=   24.861 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530236498223 end_ns=530236536756 notify->complete=   38.533 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530236559787 end_ns=530236583876 notify->complete=   24.089 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530236611992 end_ns=530236636895 notify->complete=   24.903 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530238307753 end_ns=530238340427 notify->complete=   32.674 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530238366835 end_ns=530238389662 notify->complete=   22.827 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=530238415907 end_ns=530238439588 notify->complete=   23.681 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  530.575186] roguard: t_flush seq=12346 src=local_all range=[0x0-0x0) ts_ns=530249537407 debounce_ms=10
+[  530.594362] roguard: t_check seq=12346 src=local_all range=[0x0-0x0) ts_ns=530268714938 delta_from_flush_ns=19177531
+[  530.596115] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  530.597871] roguard: t_flush seq=12347 src=local_all range=[0x0-0x0) ts_ns=530272222792 debounce_ms=10
+[  530.601478] roguard: t_flush seq=12348 src=local_all range=[0x0-0x0) ts_ns=530275829196 debounce_ms=10
+[  530.602092] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  530.602114] [ex] replay: pte_write ts_ns=530276467258 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  530.623318] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  530.626291] roguard: t_check seq=12348 src=local_all range=[0x0-0x0) ts_ns=530300644911 delta_from_flush_ns=24815715
+[  530.626317] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  530.646748] roguard: t_check seq=12348 src=local_all range=[0x0-0x0) ts_ns=530321098768 delta_from_flush_ns=45269572
+[  530.646951] Mem abort info:
+[  530.700569] ESR = 0x000000009600004e
+[  530.704919] EC = 0x25: DABT (current EL), IL = 32 bits
+[  530.710899] SET = 0, FnV = 0
+[  530.714634] EA = 0, S1PTW = 0
+[  530.718452] FSC = 0x0e: level 2 permission fault
+[  530.723938] Data abort info:
+[  530.727474] ISV = 0, ISS = 0x0000004e
+[  530.732008] CM = 0, WnR = 1
+[  530.735645] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  530.743065] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=164352376300 end_ns=164352389728 notify->complete=   13.428 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=164382569619 end_ns=164394689125 notify->complete=12119.506 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=164394708209 end_ns=164394724038 notify->complete=   15.829 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=164394740883 end_ns=164394754270 notify->complete=   13.387 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  164.708504] roguard: t_flush seq=3721 src=local_all range=[0x0-0x0) ts_ns=164382578042 debounce_ms=10
+[  164.734150] roguard: t_check seq=3721 src=local_all range=[0x0-0x0) ts_ns=164408225055 delta_from_flush_ns=25647013
+[  164.736249] roguard: t_flush seq=3722 src=local_all range=[0x0-0x0) ts_ns=164410322426 debounce_ms=10
+[  164.753470] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  164.754203] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  164.755861] roguard: t_check seq=3722 src=local_all range=[0x0-0x0) ts_ns=164429934405 delta_from_flush_ns=19611979
+[  164.759998] [ex] replay: pte_write ts_ns=164434073566 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  164.761216] roguard: t_flush seq=3723 src=local_all range=[0x0-0x0) ts_ns=164435289467 debounce_ms=10
+[  164.770711] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  164.786808] roguard: t_check seq=3723 src=local_all range=[0x0-0x0) ts_ns=164460883055 delta_from_flush_ns=25593588
+[  164.808243] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  164.835841] Mem abort info:
+[  164.839074] ESR = 0x000000009600004e
+[  164.843624] EC = 0x25: DABT (current EL), IL = 32 bits
+[  164.849529] SET = 0, FnV = 0
+[  164.853373] EA = 0, S1PTW = 0
+[  164.857083] FSC = 0x0e: level 2 permission fault
+[  164.862633] Data abort info:
+[  164.866235] ISV = 0, ISS = 0x0000004e
+[  164.870811] CM = 0, WnR = 1
+[  164.874355] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  164.881797] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=336300258790 end_ns=336300283163 notify->complete=   24.373 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=336300309815 end_ns=336300335246 notify->complete=   25.431 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=336303188640 end_ns=336303223593 notify->complete=   34.953 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=336303266114 end_ns=336303290162 notify->complete=   24.048 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=336303321574 end_ns=336303350953 notify->complete=   29.379 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  336.636908] roguard: t_flush seq=8297 src=local_all range=[0x0-0x0) ts_ns=336311677369 debounce_ms=10
+[  336.659874] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  336.660682] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  336.661859] roguard: t_check seq=8297 src=local_all range=[0x0-0x0) ts_ns=336336628947 delta_from_flush_ns=24951578
+[  336.664770] [ex] replay: pte_write ts_ns=336339541097 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  336.665988] roguard: t_flush seq=8298 src=local_all range=[0x0-0x0) ts_ns=336340757528 debounce_ms=10
+[  336.675698] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  336.710574] roguard: t_check seq=8298 src=local_all range=[0x0-0x0) ts_ns=336385345704 delta_from_flush_ns=44588176
+[  336.713149] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  336.731354] Mem abort info:
+[  336.743936] ESR = 0x000000009600004e
+[  336.748401] EC = 0x25: DABT (current EL), IL = 32 bits
+[  336.754407] SET = 0, FnV = 0
+[  336.758104] EA = 0, S1PTW = 0
+[  336.761835] FSC = 0x0e: level 2 permission fault
+[  336.767447] Data abort info:
+[  336.770973] ISV = 0, ISS = 0x0000004e
+[  336.775553] CM = 0, WnR = 1
+[  336.779140] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  336.786530] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=539629853940 end_ns=539629876523 notify->complete=   22.583 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539629902891 end_ns=539629927427 notify->complete=   24.536 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539632436094 end_ns=539632470599 notify->complete=   34.505 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539632498228 end_ns=539632520648 notify->complete=   22.420 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539632546730 end_ns=539632571144 notify->complete=   24.414 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539636341937 end_ns=539636376157 notify->complete=   34.220 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539636404844 end_ns=539636427712 notify->complete=   22.868 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539636453794 end_ns=539636478086 notify->complete=   24.292 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539654961322 end_ns=539654982603 notify->complete=   21.281 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539654998553 end_ns=539655011655 notify->complete=   13.102 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=539655026751 end_ns=539655040301 notify->complete=   13.550 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  539.983084] roguard: t_flush seq=13637 src=local_all range=[0x0-0x0) ts_ns=539657570452 debounce_ms=10
+[  540.015493] roguard: t_check seq=13637 src=local_all range=[0x0-0x0) ts_ns=539689978615 delta_from_flush_ns=32408163
+[  540.022661] roguard: t_flush seq=13638 src=local_all range=[0x0-0x0) ts_ns=539697146340 debounce_ms=10
+[  540.036776] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  540.037482] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  540.038195] roguard: t_check seq=13638 src=local_all range=[0x0-0x0) ts_ns=539712682676 delta_from_flush_ns=15536336
+[  540.039736] [ex] replay: pte_write ts_ns=539714224424 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  540.051607] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  540.052324] roguard: t_flush seq=13639 src=local_all range=[0x0-0x0) ts_ns=539726810361 debounce_ms=10
+[  540.085997] roguard: t_check seq=13639 src=local_all range=[0x0-0x0) ts_ns=539760485532 delta_from_flush_ns=33675171
+[  540.088456] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  540.106839] Mem abort info:
+[  540.119440] ESR = 0x000000009600004e
+[  540.123766] EC = 0x25: DABT (current EL), IL = 32 bits
+[  540.129862] SET = 0, FnV = 0
+[  540.133512] EA = 0, S1PTW = 0
+[  540.137355] FSC = 0x0e: level 2 permission fault
+[  540.142763] Data abort info:
+[  540.146457] ISV = 0, ISS = 0x0000004e
+[  540.150845] CM = 0, WnR = 1
+[  540.154605] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  540.162017] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=226412552966 end_ns=226420526314 notify->complete= 7973.348 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=226420553902 end_ns=226420575223 notify->complete=   21.321 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=226420596992 end_ns=226420615954 notify->complete=   18.962 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=226423122342 end_ns=226423151883 notify->complete=   29.541 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=226423176989 end_ns=226423195300 notify->complete=   18.311 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=226423215970 end_ns=226423234647 notify->complete=   18.677 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  226.787108] roguard: t_flush seq=6106 src=local_all range=[0x0-0x0) ts_ns=226461668037 debounce_ms=10
+[  226.802277] roguard: t_check seq=6106 src=local_all range=[0x0-0x0) ts_ns=226476837674 delta_from_flush_ns=15169637
+[  226.806236] roguard: t_flush seq=6107 src=local_all range=[0x0-0x0) ts_ns=226480796659 debounce_ms=10
+[  226.822149] roguard: t_check seq=6107 src=local_all range=[0x0-0x0) ts_ns=226496710152 delta_from_flush_ns=15913493
+[  226.823431] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  226.829159] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  226.830243] roguard: t_flush seq=6108 src=local_all range=[0x0-0x0) ts_ns=226504804187 debounce_ms=10
+[  226.838704] [ex] replay: pte_write ts_ns=226513265531 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  226.864216] roguard: t_check seq=6108 src=local_all range=[0x0-0x0) ts_ns=226538775459 delta_from_flush_ns=33971272
+[  226.864239] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  226.865552] roguard: t_flush seq=6109 src=local_all range=[0x0-0x0) ts_ns=226540111682 debounce_ms=10
+[  226.894309] roguard: t_check seq=6109 src=local_all range=[0x0-0x0) ts_ns=226568871081 delta_from_flush_ns=28759399
+[  226.896526] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  226.915083] Mem abort info:
+[  226.927791] ESR = 0x000000009600004e
+[  226.932009] EC = 0x25: DABT (current EL), IL = 32 bits
+[  226.938081] SET = 0, FnV = 0
+[  226.941722] EA = 0, S1PTW = 0
+[  226.945653] FSC = 0x0e: level 2 permission fault
+[  226.950995] Data abort info:
+[  226.954722] ISV = 0, ISS = 0x0000004e
+[  226.959085] CM = 0, WnR = 1
+[  226.962834] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  226.970113] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=164519572507 end_ns=164520452716 notify->complete=  880.209 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=164520474322 end_ns=164520492958 notify->complete=   18.636 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=164520513547 end_ns=164520532061 notify->complete=   18.514 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=164522259804 end_ns=164522288368 notify->complete=   28.564 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=164522306475 end_ns=164522324013 notify->complete=   17.538 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=164522344317 end_ns=164522362262 notify->complete=   17.945 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  164.871770] roguard: t_flush seq=3984 src=local_all range=[0x0-0x0) ts_ns=164546155515 debounce_ms=10
+[  164.871795] roguard: t_flush seq=3985 src=local_all range=[0x0-0x0) ts_ns=164546180946 debounce_ms=10
+[  164.886228] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  164.889757] roguard: t_check seq=3985 src=local_all range=[0x0-0x0) ts_ns=164564142616 delta_from_flush_ns=17961670
+[  164.904786] roguard: t_check seq=3985 src=local_all range=[0x0-0x0) ts_ns=164579172117 delta_from_flush_ns=32991171
+[  164.906265] roguard: t_flush seq=3986 src=local_all range=[0x0-0x0) ts_ns=164580649412 debounce_ms=10
+[  164.906479] roguard: t_flush seq=3987 src=local_all range=[0x0-0x0) ts_ns=164580863197 debounce_ms=10
+[  164.913946] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  164.922155] roguard: t_check seq=3987 src=local_all range=[0x0-0x0) ts_ns=164596541786 delta_from_flush_ns=15678589
+[  164.947708] roguard: t_check seq=3987 src=local_all range=[0x0-0x0) ts_ns=164622092812 delta_from_flush_ns=41229615
+[  164.955294] [ex] replay: pte_write ts_ns=164629681720 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  164.965865] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+---
+start_ns=478665971831 end_ns=478666011951 notify->complete=   40.120 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=478666045480 end_ns=478666067737 notify->complete=   22.257 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=478666095203 end_ns=478666119739 notify->complete=   24.536 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=478672349313 end_ns=478672383452 notify->complete=   34.139 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=478672423654 end_ns=478672449940 notify->complete=   26.286 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=478672482736 end_ns=478672508696 notify->complete=   25.960 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=478684335316 end_ns=478684367827 notify->complete=   32.511 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=478684395211 end_ns=478684417794 notify->complete=   22.583 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=478684445057 end_ns=478684469878 notify->complete=   24.821 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  478.998881] roguard: t_flush seq=10713 src=local_all range=[0x0-0x0) ts_ns=478673351103 debounce_ms=10
+[  479.021779] roguard: t_check seq=10713 src=local_all range=[0x0-0x0) ts_ns=478696249704 delta_from_flush_ns=22898601
+[  479.022209] roguard: t_flush seq=10714 src=local_all range=[0x0-0x0) ts_ns=478696679513 debounce_ms=10
+[  479.042175] roguard: t_check seq=10714 src=local_all range=[0x0-0x0) ts_ns=478716644275 delta_from_flush_ns=19964762
+[  479.043767] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  479.049383] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  479.051151] roguard: t_flush seq=10715 src=local_all range=[0x0-0x0) ts_ns=478725622221 debounce_ms=10
+[  479.059009] [ex] replay: pte_write ts_ns=478733481190 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  479.084563] roguard: t_check seq=10715 src=local_all range=[0x0-0x0) ts_ns=478759033843 delta_from_flush_ns=33411622
+[  479.085903] roguard: t_flush seq=10716 src=local_all range=[0x0-0x0) ts_ns=478760373361 debounce_ms=10
+[  479.096081] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  479.105720] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  479.121734] roguard: t_check seq=10716 src=local_all range=[0x0-0x0) ts_ns=478796206206 delta_from_flush_ns=35832845
+[  479.124444] Mem abort info:
+[  479.148325] ESR = 0x000000009600004e
+[  479.152675] EC = 0x25: DABT (current EL), IL = 32 bits
+[  479.158672] SET = 0, FnV = 0
+[  479.162329] EA = 0, S1PTW = 0
+[  479.166224] FSC = 0x0e: level 2 permission fault
+[  479.171688] Data abort info:
+[  479.175273] ISV = 0, ISS = 0x0000004e
+[  479.179814] CM = 0, WnR = 1
+[  479.183323] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  479.190831] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+[  479.202029] Internal error: Oops: 000000009600004e [#1] PREEMPT SMP
+---
+start_ns=1562166483265 end_ns=1562166503976 notify->complete=   20.711 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1562166520984 end_ns=1562166533639 notify->complete=   12.655 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1562166548165 end_ns=1562166561919 notify->complete=   13.754 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[ 1562.511348] roguard: t_flush seq=31582 src=local_all range=[0x0-0x0) ts_ns=1562186041126 debounce_ms=10
+[ 1562.549648] roguard: t_check seq=31582 src=local_all range=[0x0-0x0) ts_ns=1562224342273 delta_from_flush_ns=38301147
+[ 1562.554897] roguard: t_flush seq=31583 src=local_all range=[0x0-0x0) ts_ns=1562229590483 debounce_ms=10
+[ 1562.554958] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 1562.562683] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[ 1562.571583] roguard: t_check seq=31583 src=local_all range=[0x0-0x0) ts_ns=1562246276315 delta_from_flush_ns=16685832
+[ 1562.571898] [ex] replay: pte_write ts_ns=1562246592355 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[ 1562.583152] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 1562.584128] roguard: t_flush seq=31584 src=local_all range=[0x0-0x0) ts_ns=1562258821806 debounce_ms=10
+[ 1562.618053] roguard: t_check seq=31584 src=local_all range=[0x0-0x0) ts_ns=1562292747669 delta_from_flush_ns=33925863
+[ 1562.620257] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[ 1562.638964] Mem abort info:
+[ 1562.651694] ESR = 0x000000009600004e
+[ 1562.655999] EC = 0x25: DABT (current EL), IL = 32 bits
+[ 1562.661907] SET = 0, FnV = 0
+[ 1562.665674] EA = 0, S1PTW = 0
+[ 1562.669432] FSC = 0x0e: level 2 permission fault
+[ 1562.674981] Data abort info:
+[ 1562.678517] ISV = 0, ISS = 0x0000004e
+[ 1562.683087] CM = 0, WnR = 1
+[ 1562.686656] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[ 1562.694131] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+[ 1562.705354] Internal error: Oops: 000000009600004e [#1] PREEMPT SMP
+---
+start_ns=196260662163 end_ns=196260702365 notify->complete=   40.202 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=196352191460 end_ns=196352624647 notify->complete=  433.187 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=196352645196 end_ns=196352658705 notify->complete=   13.509 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=196352675022 end_ns=196352688775 notify->complete=   13.753 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  197.179380] roguard: t_flush seq=5023 src=local_all range=[0x0-0x0) ts_ns=196853605320 debounce_ms=10
+[  197.194003] roguard: t_check seq=5023 src=local_all range=[0x0-0x0) ts_ns=196868227878 delta_from_flush_ns=14622558
+[  197.194269] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  197.194969] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  197.195256] roguard: t_flush seq=5024 src=local_all range=[0x0-0x0) ts_ns=196869481337 debounce_ms=10
+[  197.201502] [ex] replay: pte_write ts_ns=196875727919 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  197.226786] roguard: t_check seq=5024 src=local_all range=[0x0-0x0) ts_ns=196901010186 delta_from_flush_ns=31528849
+[  197.228274] roguard: t_flush seq=5025 src=local_all range=[0x0-0x0) ts_ns=196902495375 debounce_ms=10
+[  197.238430] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  197.248209] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  197.266743] Mem abort info:
+[  197.269973] roguard: t_check seq=5025 src=local_all range=[0x0-0x0) ts_ns=196944197971 delta_from_flush_ns=41702596
+[  197.269977] ESR = 0x000000009600004e
+[  197.281339] EC = 0x25: DABT (current EL), IL = 32 bits
+[  197.300744] SET = 0, FnV = 0
+[  197.304455] EA = 0, S1PTW = 0
+[  197.308342] FSC = 0x0e: level 2 permission fault
+[  197.313719] Data abort info:
+[  197.317289] ISV = 0, ISS = 0x0000004e
+[  197.321758] CM = 0, WnR = 1
+[  197.325468] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  197.332833] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=17050622893903 end_ns=17050622928938 notify->complete=   35.035 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=17050622957421 end_ns=17050622981916 notify->complete=   24.495 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=17050623009952 end_ns=17050623034935 notify->complete=   24.983 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=17050628366845 end_ns=17050628402082 notify->complete=   35.237 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=17050628435367 end_ns=17050628458601 notify->complete=   23.234 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=17050628495222 end_ns=17050628519880 notify->complete=   24.658 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[17050.962509] roguard: t_flush seq=317036 src=local_all range=[0x0-0x0) ts_ns=17050637068301 debounce_ms=10
+[17050.982068] roguard: t_check seq=317036 src=local_all range=[0x0-0x0) ts_ns=17050656627098 delta_from_flush_ns=19558797
+[17050.983270] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[17050.989111] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[17050.989866] roguard: t_flush seq=317037 src=local_all range=[0x0-0x0) ts_ns=17050664425967 debounce_ms=10
+[17050.998032] [ex] replay: pte_write ts_ns=17050672593773 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[17051.024292] roguard: t_check seq=317037 src=local_all range=[0x0-0x0) ts_ns=17050698853051 delta_from_flush_ns=34427084
+[17051.025688] roguard: t_flush seq=317038 src=local_all range=[0x0-0x0) ts_ns=17050700248477 debounce_ms=10
+[17051.036013] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[17051.045589] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[17051.045610] Mem abort info:
+[17051.045616] ESR = 0x000000009600004e
+[17051.045625] EC = 0x25: DABT (current EL), IL = 32 bits
+[17051.045637] SET = 0, FnV = 0
+[17051.045642] EA = 0, S1PTW = 0
+[17051.045652] FSC = 0x0e: level 2 permission fault
+[17051.045660] Data abort info:
+[17051.045665] ISV = 0, ISS = 0x0000004e
+[17051.045676] CM = 0, WnR = 1
+[17051.045685] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[17051.045699] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+[17051.045753] Internal error: Oops: 000000009600004e [#1] PREEMPT SMP
+[17051.045802] debug-snapshot dss: context saved(CPU:0)
+---
+start_ns=492628107743 end_ns=492628973913 notify->complete=  866.170 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=492628997351 end_ns=492629015661 notify->complete=   18.310 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=492629036983 end_ns=492629056555 notify->complete=   19.572 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=492630582800 end_ns=492630610306 notify->complete=   27.506 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=492630635738 end_ns=492630653641 notify->complete=   17.903 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=492630674393 end_ns=492630693924 notify->complete=   19.531 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  492.972781] roguard: t_flush seq=11456 src=local_all range=[0x0-0x0) ts_ns=492647064123 debounce_ms=10
+[  492.986334] roguard: t_check seq=11456 src=local_all range=[0x0-0x0) ts_ns=492660619055 delta_from_flush_ns=13554932
+[  492.987108] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  492.988548] roguard: t_flush seq=11457 src=local_all range=[0x0-0x0) ts_ns=492662832352 debounce_ms=10
+[  492.990175] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  493.009612] [ex] replay: pte_write ts_ns=492683897538 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  493.025362] roguard: t_check seq=11457 src=local_all range=[0x0-0x0) ts_ns=492699647090 delta_from_flush_ns=36814738
+[  493.025384] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  493.066012] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  493.066721] Mem abort info:
+[  493.066983] ESR = 0x000000009600004e
+[  493.067318] EC = 0x25: DABT (current EL), IL = 32 bits
+[  493.068989] SET = 0, FnV = 0
+[  493.072881] EA = 0, S1PTW = 0
+[  493.076868] FSC = 0x0e: level 2 permission fault
+[  493.082128] Data abort info:
+[  493.085822] ISV = 0, ISS = 0x0000004e
+[  493.090216] CM = 0, WnR = 1
+[  493.094021] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  493.101344] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+---
+start_ns=393869665433 end_ns=393869684720 notify->complete=   19.287 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394052179146 end_ns=394053040759 notify->complete=  861.613 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394053065254 end_ns=394053083321 notify->complete=   18.067 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394053104398 end_ns=394053123441 notify->complete=   19.043 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394062220284 end_ns=394062249865 notify->complete=   29.581 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394062274483 end_ns=394062292305 notify->complete=   17.822 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394062313342 end_ns=394062332507 notify->complete=   19.165 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394064370145 end_ns=394064399524 notify->complete=   29.379 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394064424792 end_ns=394064442777 notify->complete=   17.985 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394064463651 end_ns=394064482938 notify->complete=   19.287 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394067958484 end_ns=394067988676 notify->complete=   30.192 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394068013537 end_ns=394068031766 notify->complete=   18.229 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394068052274 end_ns=394068071765 notify->complete=   19.491 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394071039782 end_ns=394071071073 notify->complete=   31.291 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394071097644 end_ns=394071119291 notify->complete=   21.647 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394071140694 end_ns=394071160144 notify->complete=   19.450 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394201357287 end_ns=394201376330 notify->complete=   19.043 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394201393054 end_ns=394201406929 notify->complete=   13.875 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394201418729 end_ns=394201429105 notify->complete=   10.376 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394208518217 end_ns=394208532173 notify->complete=   13.956 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394208544218 end_ns=394208555407 notify->complete=   11.189 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394208569283 end_ns=394208580188 notify->complete=   10.905 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394210834948 end_ns=394210854480 notify->complete=   19.532 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394210870756 end_ns=394210880196 notify->complete=    9.440 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=394210891711 end_ns=394210901884 notify->complete=   10.173 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  394.377715] roguard: t_flush seq=9635 src=local_all range=[0x0-0x0) ts_ns=394052197294 debounce_ms=10
+[  394.382742] roguard: t_check seq=9635 src=local_all range=[0x0-0x0) ts_ns=394057226265 delta_from_flush_ns=5028971
+[  394.385569] roguard: t_flush seq=9636 src=local_all range=[0x0-0x0) ts_ns=394060052844 debounce_ms=10
+[  394.397777] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  394.398861] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  394.402816] roguard: t_check seq=9636 src=local_all range=[0x0-0x0) ts_ns=394077299589 delta_from_flush_ns=17246745
+[  394.404962] [ex] replay: pte_write ts_ns=394079446846 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  394.416267] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  394.431735] roguard: t_flush seq=9637 src=local_all range=[0x0-0x0) ts_ns=394106219144 debounce_ms=10
+[  394.438051] roguard: t_flush seq=9638 src=local_all range=[0x0-0x0) ts_ns=394112531360 debounce_ms=10
+[  394.452796] [ex] replay: target_write ts_ns=394127280912 cpu=0 target=0xffffffc009568ac5 len=8 data=DEADBEEF
+[  394.454127] roguard: t_check seq=9638 src=local_all range=[0x0-0x0) ts_ns=394128612170 delta_from_flush_ns=16080810
+[  394.454150] roguard: DEADBEEF4Unexpected kernel BRK exception at EL1
+[  394.473656] roguard: t_check seq=9638 src=local_all range=[0x0-0x0) ts_ns=394148141630 delta_from_flush_ns=35610270
+[  394.482267] [ex] replay: pte_restore ts_ns=394156752551 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  395.204488] cpif: pcie_send_ap2cp_irq: Reserve doorbell interrupt: PCI not powered on
+[  395.213921] exynos-pcie-rc 12100000.pcie: Updated MSI Control Addr: 0x00000000f6200000
+[  395.253340] logbuffer_pcie0: [  109] L0(0x11)
+---
+start_ns=452360878068 end_ns=452360905452 notify->complete=   27.384 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=452360927262 end_ns=452360946997 notify->complete=   19.735 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=452409071834 end_ns=452409102433 notify->complete=   30.599 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=452409130672 end_ns=452409148698 notify->complete=   18.026 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=452409170060 end_ns=452409189876 notify->complete=   19.816 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[  452.719581] roguard: t_flush seq=10243 src=local_all range=[0x0-0x0) ts_ns=452394064632 debounce_ms=10
+[  452.735886] roguard: t_check seq=10243 src=local_all range=[0x0-0x0) ts_ns=452410369889 delta_from_flush_ns=16305257
+[  452.747129] roguard: t_flush seq=10244 src=local_all range=[0x0-0x0) ts_ns=452421612524 debounce_ms=10
+[  452.752428] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  452.753026] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[  452.757061] [ex] replay: pte_write ts_ns=452431546647 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[  452.762126] roguard: t_check seq=10244 src=local_all range=[0x0-0x0) ts_ns=452436611344 delta_from_flush_ns=14998820
+[  452.771088] roguard: t_flush seq=10245 src=local_all range=[0x0-0x0) ts_ns=452445572282 debounce_ms=10
+[  452.780073] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  452.789687] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[  452.789706] Mem abort info:
+[  452.789712] ESR = 0x000000009600004e
+[  452.789719] EC = 0x25: DABT (current EL), IL = 32 bits
+[  452.789734] SET = 0, FnV = 0
+[  452.789741] EA = 0, S1PTW = 0
+[  452.789749] FSC = 0x0e: level 2 permission fault
+[  452.789756] Data abort info:
+[  452.789761] ISV = 0, ISS = 0x0000004e
+[  452.789769] CM = 0, WnR = 1
+[  452.789779] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[  452.789796] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+[  452.789850] Internal error: Oops: 000000009600004e [#1] PREEMPT SMP
+[  452.789899] debug-snapshot dss: context saved(CPU:0)
+---
+start_ns=1781413905695 end_ns=1781413939427 notify->complete=   33.732 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781413966811 end_ns=1781413989964 notify->complete=   23.153 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781414032811 end_ns=1781414057591 notify->complete=   24.780 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781435170221 end_ns=1781435205540 notify->complete=   35.319 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781435234552 end_ns=1781435257623 notify->complete=   23.071 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781435284601 end_ns=1781435309300 notify->complete=   24.699 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781604341038 end_ns=1781604371230 notify->complete=   30.192 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781604396092 end_ns=1781604410700 notify->complete=   14.608 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781604426487 end_ns=1781604439590 notify->complete=   13.103 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781605406346 end_ns=1781605425470 notify->complete=   19.124 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781605437514 end_ns=1781605449355 notify->complete=   11.841 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781605464004 end_ns=1781605476943 notify->complete=   12.939 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781636303156 end_ns=1781636344171 notify->complete=   41.015 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781636381077 end_ns=1781636403986 notify->complete=   22.909 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781636431859 end_ns=1781636456191 notify->complete=   24.332 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781637451919 end_ns=1781637484918 notify->complete=   32.999 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781637506321 end_ns=1781637528620 notify->complete=   22.299 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1781637555841 end_ns=1781637580377 notify->complete=   24.536 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[ 1781.785740] roguard: t_flush seq=42937 src=local_all range=[0x0-0x0) ts_ns=1781460440281 debounce_ms=10
+[ 1781.801473] roguard: t_check seq=42937 src=local_all range=[0x0-0x0) ts_ns=1781476175592 delta_from_flush_ns=15735311
+[ 1781.814857] roguard: t_flush seq=42938 src=local_all range=[0x0-0x0) ts_ns=1781489559259 debounce_ms=10
+[ 1781.815284] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 1781.815890] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[ 1781.821061] [ex] replay: pte_write ts_ns=1781495764704 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[ 1781.837129] roguard: t_check seq=42938 src=local_all range=[0x0-0x0) ts_ns=1781511830988 delta_from_flush_ns=22271729
+[ 1781.848277] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 1781.849488] roguard: t_flush seq=42939 src=local_all range=[0x0-0x0) ts_ns=1781524189834 debounce_ms=10
+[ 1781.857409] [ex] replay: target_write ts_ns=1781532111587 cpu=0 target=0xffffffc009568ac5 len=8 data=DEADBEEF
+[ 1781.878069] [ex] replay: pte_restore ts_ns=1781552772313 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 1781.891745] roguard: t_check seq=42939 src=local_all range=[0x0-0x0) ts_ns=1781566447280 delta_from_flush_ns=42257446
+[ 1784.581966] st21nfc i2c-st21nfc: Error: Switched from IDLE to IDLE!: 1b39c0, ntf=0
+---
+start_ns=1826609559078 end_ns=1826609583492 notify->complete=   24.414 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1826611749914 end_ns=1826611783646 notify->complete=   33.732 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1826611811234 end_ns=1826611833899 notify->complete=   22.665 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=1826611860551 end_ns=1826611885209 notify->complete=   24.658 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[ 1826.978393] roguard: t_flush seq=43161 src=local_all range=[0x0-0x0) ts_ns=1826653094926 debounce_ms=10
+[ 1826.978396] roguard: t_flush seq=43162 src=local_all range=[0x0-0x0) ts_ns=1826653097855 debounce_ms=10
+[ 1826.997473] roguard: t_check seq=43162 src=local_all range=[0x0-0x0) ts_ns=1826672175248 delta_from_flush_ns=19077393
+[ 1827.017589] roguard: t_check seq=43162 src=local_all range=[0x0-0x0) ts_ns=1826692292151 delta_from_flush_ns=39194296
+[ 1827.045954] roguard: t_flush seq=43163 src=local_all range=[0x0-0x0) ts_ns=1826720655432 debounce_ms=10
+[ 1827.059860] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 1827.060507] [ex] replay: saved_original cpu=0 target=0xffffffc009568ac5 value=0x00647274696e6900
+[ 1827.061286] [ex] replay: pte_write ts_ns=1826735989498 cpu=0 target=0xffffffc009568ac5 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[ 1827.065508] roguard: t_check seq=43163 src=local_all range=[0x0-0x0) ts_ns=1826740211015 delta_from_flush_ns=19555583
+[ 1827.073144] roguard: t_flush seq=43164 src=local_all range=[0x0-0x0) ts_ns=1826747846147 debounce_ms=10
+[ 1827.073560] roguard: t_flush seq=43165 src=local_all range=[0x0-0x0) ts_ns=1826748261796 debounce_ms=10
+[ 1827.082938] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 1827.092944] Unable to handle kernel write to read-only memory at virtual address ffffffc009568ac5
+[ 1827.092971] Mem abort info:
+[ 1827.092977] ESR = 0x000000009600004e
+[ 1827.092987] EC = 0x25: DABT (current EL), IL = 32 bits
+[ 1827.093004] SET = 0, FnV = 0
+[ 1827.093012] EA = 0, S1PTW = 0
+[ 1827.093025] FSC = 0x0e: level 2 permission fault
+[ 1827.093033] Data abort info:
+[ 1827.093039] ISV = 0, ISS = 0x0000004e
+[ 1827.093045] CM = 0, WnR = 1
+[ 1827.093055] swapper pgtable: 4k pages, 39-bit VAs, pgdp=0000000081c68000
+[ 1827.093073] [ffffffc009568ac5] pgd=10000009c88ff003, p4d=10000009c88ff003, pud=10000009c88ff003, pmd=0060000081400701
+[ 1827.093131] Internal error: Oops: 000000009600004e [#1] PREEMPT SMP
+---
+start_ns=2245736466631 end_ns=2245736493364 notify->complete=   26.733 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245856363848 end_ns=2245856395871 notify->complete=   32.023 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245856418047 end_ns=2245856430173 notify->complete=   12.126 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245856446571 end_ns=2245856459673 notify->complete=   13.102 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245896238766 end_ns=2245896258135 notify->complete=   19.369 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245896277300 end_ns=2245896289507 notify->complete=   12.207 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245896305213 end_ns=2245896317949 notify->complete=   12.736 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245900228228 end_ns=2245900247067 notify->complete=   18.839 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245900261512 end_ns=2245900273841 notify->complete=   12.329 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245900286008 end_ns=2245900296384 notify->complete=   10.376 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245940137204 end_ns=2245940147580 notify->complete=   10.376 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245940155799 end_ns=2245940162554 notify->complete=    6.755 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2245940170529 end_ns=2245940177731 notify->complete=    7.202 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2246044675982 end_ns=2246044693234 notify->complete=   17.252 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2246044704261 end_ns=2246044715858 notify->complete=   11.597 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2246044729977 end_ns=2246044742754 notify->complete=   12.777 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2246046095741 end_ns=2246046111040 notify->complete=   15.299 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2246046121009 end_ns=2246046132809 notify->complete=   11.800 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2246046146644 end_ns=2246046159258 notify->complete=   12.614 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2246047832516 end_ns=2246047851966 notify->complete=   19.450 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2246047869829 end_ns=2246047881629 notify->complete=   11.800 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+start_ns=2246047896074 end_ns=2246047910764 notify->complete=   14.690 us mode=local_all       cpu=0->0 pid=0/0 comm=swapper/0
+
+[ 2246.050500] roguard: t_flush seq=38706 src=local_all range=[0x0-0x0) ts_ns=2245725128984 debounce_ms=10
+[ 2246.058106] roguard: t_check seq=38706 src=local_all range=[0x0-0x0) ts_ns=2245732736691 delta_from_flush_ns=7607707
+[ 2246.058565] roguard: t_flush seq=38707 src=local_all range=[0x0-0x0) ts_ns=2245733195309 debounce_ms=10
+[ 2246.071215] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2246.072061] [ex] replay: saved_original cpu=0 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2246.073981] roguard: t_check seq=38707 src=local_all range=[0x0-0x0) ts_ns=2245748611203 delta_from_flush_ns=15415894
+[ 2246.074141] roguard: t_flush seq=38708 src=local_all range=[0x0-0x0) ts_ns=2245748771196 debounce_ms=10
+[ 2246.078143] [ex] replay: pte_write ts_ns=2245752775265 cpu=0 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=20000
+[ 1827.082938] roguard:  became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2246.102093] roguard: t_check seq=38708 src=local_all range=[0x0-0x0) ts_ns=2245776724565 delta_from_flush_ns=27953369
+[ 2246.136715] [ex] replay: target_write ts_ns=2245811347124 cpu=0 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2246.150644] [ex] replay: pte_restore ts_ns=2245825276405 cpu=0 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---

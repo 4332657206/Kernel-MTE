@@ -1,0 +1,1920 @@
+
+### iteration 2/60 | wallclock=2026-04-22T01:36:04 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.170 | returncode=0
+log_name=lmbench_roguard_off_iter_02.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1338 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.2091 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1676 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.1261 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1428 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1829 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 449.4167 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5735.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9973.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.93
+4 9.08
+8 9.92
+16 11.57
+32 13.60
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.599
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1887 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.0330 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.2146 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_02.log
+
+### iteration 4/60 | wallclock=2026-04-22T01:47:40 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.180 | returncode=0
+log_name=lmbench_roguard_off_iter_04.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1622 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.2102 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1880 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0227 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1431 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1822 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 450.7692 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 4868.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9797.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.94
+4 9.20
+8 9.55
+16 11.30
+32 13.30
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.685
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1916 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.2214 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 15.3870 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_04.log
+
+### iteration 6/60 | wallclock=2026-04-22T01:59:18 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.180 | returncode=0
+log_name=lmbench_roguard_off_iter_06.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1336 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1774 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.2043 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 1.9662 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1160 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1835 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 398.2143 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 4921.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9335.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.92
+4 9.13
+8 9.97
+16 12.24
+32 13.20
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 11
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1993 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.3910 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.5058 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_06.log
+
+### iteration 8/60 | wallclock=2026-04-22T02:10:54 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.170 | returncode=0
+log_name=lmbench_roguard_off_iter_08.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1339 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.2094 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1647 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 1.9924 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1154 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1822 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 390.0000 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5308.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9864.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 4.12
+4 9.44
+8 10.10
+16 12.66
+32 12.50
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.257
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 15
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1913 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.0639 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.4364 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_08.log
+
+### iteration 10/60 | wallclock=2026-04-22T02:22:30 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.130 | returncode=0
+log_name=lmbench_roguard_off_iter_10.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1624 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1788 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1677 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0025 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1593 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1860 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 400.4286 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 4686.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9946.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.66
+2 3.91
+4 9.02
+8 9.74
+16 13.22
+32 13.63
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.620
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1907 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.5296 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.0942 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_10.log
+
+### iteration 12/60 | wallclock=2026-04-22T02:34:10 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.180 | returncode=0
+log_name=lmbench_roguard_off_iter_12.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1622 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.2211 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1648 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0951 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1000 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1822 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 409.9333 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5516.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9872.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.65
+2 3.91
+4 9.07
+8 9.59
+16 12.24
+32 12.80
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.875
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1900 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.4748 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.0820 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_12.log
+
+### iteration 14/60 | wallclock=2026-04-22T02:45:43 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.170 | returncode=0
+log_name=lmbench_roguard_off_iter_14.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1629 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1744 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1676 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0025 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1352 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1886 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 390.4615 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5630.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 18220.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.66
+2 4.10
+4 9.08
+8 10.25
+16 12.02
+32 13.16
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 11
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1911 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.4814 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.2731 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_14.log
+
+### iteration 16/60 | wallclock=2026-04-22T02:59:30 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.170 | returncode=0
+log_name=lmbench_roguard_off_iter_16.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1341 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.2150 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1882 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0920 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1391 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1828 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 420.1538 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5593.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9855.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.65
+2 3.93
+4 9.08
+8 9.76
+16 11.95
+32 12.76
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.202
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1900 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.0271 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.1305 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_16.log
+
+### iteration 18/60 | wallclock=2026-04-22T03:11:03 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.140 | returncode=0
+log_name=lmbench_roguard_off_iter_18.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1745 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.2209 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1981 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 1.9801 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1402 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1839 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 414.1333 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5614.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 10718.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.88
+4 8.95
+8 9.61
+16 11.44
+32 12.40
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 11
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1884 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.0933 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.3879 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_18.log
+
+### iteration 20/60 | wallclock=2026-04-22T03:24:42 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.160 | returncode=0
+log_name=lmbench_roguard_off_iter_20.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1344 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1746 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1982 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.1206 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1480 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1891 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 443.9231 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5509.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9800.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.65
+2 3.92
+4 9.10
+8 10.58
+16 12.03
+32 12.97
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 11
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1911 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.6306 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.1489 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_20.log
+
+### iteration 22/60 | wallclock=2026-04-22T03:36:16 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.150 | returncode=0
+log_name=lmbench_roguard_off_iter_22.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1337 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1783 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.2046 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0584 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1198 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1840 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 400.0714 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5146.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 10423.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.91
+4 9.01
+8 10.28
+16 11.20
+32 12.62
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.421
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1906 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.1238 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.1855 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_22.log
+
+### iteration 24/60 | wallclock=2026-04-22T03:47:50 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.190 | returncode=0
+log_name=lmbench_roguard_off_iter_24.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1337 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1737 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1657 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0247 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1436 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1826 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 424.7692 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5733.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 10052.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.93
+4 8.87
+8 9.46
+16 11.84
+32 13.04
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.733
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1884 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.0975 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.0417 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_24.log
+
+### iteration 26/60 | wallclock=2026-04-22T03:59:24 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.190 | returncode=0
+log_name=lmbench_roguard_off_iter_26.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1618 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.2092 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1681 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.1323 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1198 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1816 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 439.4400 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 6022.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 12166.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.65
+2 3.86
+4 9.01
+8 9.92
+16 11.44
+32 12.76
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.621
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 15
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1910 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.1440 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.0320 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_26.log
+
+### iteration 28/60 | wallclock=2026-04-22T04:11:02 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.140 | returncode=0
+log_name=lmbench_roguard_off_iter_28.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1623 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1773 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1768 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 1.9855 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1254 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1815 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 404.4286 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5155.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9786.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.65
+2 3.93
+4 9.05
+8 9.95
+16 13.18
+32 13.46
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.590
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1896 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.1875 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 10.5164 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_28.log
+
+### iteration 30/60 | wallclock=2026-04-22T04:22:34 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.190 | returncode=0
+log_name=lmbench_roguard_off_iter_30.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1617 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1784 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1643 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0330 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1247 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1859 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 405.1034 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5224.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9620.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.91
+4 8.96
+8 9.29
+16 13.52
+32 12.80
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.646
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1922 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.3374 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.1339 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_30.log
+
+### iteration 32/60 | wallclock=2026-04-22T04:34:07 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.150 | returncode=0
+log_name=lmbench_roguard_off_iter_32.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1622 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1784 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.2007 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0098 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1631 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1917 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 396.8571 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5118.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 10233.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.66
+2 4.10
+4 11.60
+8 14.42
+16 14.15
+32 13.31
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.256
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 15
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1879 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.4152 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.2058 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_32.log
+
+### iteration 34/60 | wallclock=2026-04-22T04:47:55 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.170 | returncode=0
+log_name=lmbench_roguard_off_iter_34.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1362 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1782 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1984 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0686 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1366 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1834 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 474.9167 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5378.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 10247.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 4.07
+4 9.06
+8 10.26
+16 11.71
+32 12.66
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.339
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.2109 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.4143 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.5412 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_34.log
+
+### iteration 36/60 | wallclock=2026-04-22T05:01:35 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.200 | returncode=0
+log_name=lmbench_roguard_off_iter_36.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1335 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1829 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.2042 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0654 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1345 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1820 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 402.2143 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5415.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9775.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.65
+2 3.93
+4 9.07
+8 9.98
+16 11.12
+32 12.77
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.066
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1906 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.5011 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.0922 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_36.log
+
+### iteration 38/60 | wallclock=2026-04-22T05:15:39 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.140 | returncode=0
+log_name=lmbench_roguard_off_iter_38.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1360 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1775 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1675 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0585 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1286 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1823 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 406.5000 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5799.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 10673.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.92
+4 9.29
+8 10.23
+16 13.39
+32 12.64
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 11
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1902 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.1380 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.2587 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_38.log
+
+### iteration 40/60 | wallclock=2026-04-22T05:27:15 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.220 | returncode=0
+log_name=lmbench_roguard_off_iter_40.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1345 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1783 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1681 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 1.9667 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1448 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1823 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 415.5000 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5650.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9985.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.91
+4 8.48
+8 10.08
+16 11.43
+32 13.28
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.639
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 11
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1904 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.1733 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.2582 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_40.log
+
+### iteration 42/60 | wallclock=2026-04-22T05:38:52 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.180 | returncode=0
+log_name=lmbench_roguard_off_iter_42.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1339 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1774 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1642 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0784 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1470 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1849 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 399.8929 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5338.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9625.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.92
+4 9.06
+8 9.64
+16 12.16
+32 13.34
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.008
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 15
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1915 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.2766 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.5933 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_42.log
+
+### iteration 44/60 | wallclock=2026-04-22T05:50:27 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.190 | returncode=0
+log_name=lmbench_roguard_off_iter_44.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1622 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1737 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1980 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0553 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1349 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1819 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 413.6923 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 7325.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 10093.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.65
+2 3.90
+4 9.05
+8 9.69
+16 13.61
+32 12.79
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.120
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 11
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1903 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.3399 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.0641 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_44.log
+
+### iteration 46/60 | wallclock=2026-04-22T06:02:05 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.140 | returncode=0
+log_name=lmbench_roguard_off_iter_46.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1682 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1784 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1659 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0887 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1435 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1832 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 412.4286 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 7742.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9862.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.89
+4 9.07
+8 9.89
+16 11.10
+32 12.43
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 11
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1907 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.3202 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.0180 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_46.log
+
+### iteration 48/60 | wallclock=2026-04-22T06:13:36 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.170 | returncode=0
+log_name=lmbench_roguard_off_iter_48.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1344 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1773 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1684 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0195 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1479 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1841 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 432.5833 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5458.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9998.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 4.20
+4 9.40
+8 9.47
+16 11.68
+32 12.90
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.712
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1892 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 10.0293 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.0716 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_48.log
+
+### iteration 50/60 | wallclock=2026-04-22T06:27:18 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.150 | returncode=0
+log_name=lmbench_roguard_off_iter_50.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1342 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1783 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1983 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0319 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1437 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1827 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 404.7857 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5334.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 11068.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.65
+2 3.95
+4 9.06
+8 9.94
+16 11.59
+32 12.75
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.746
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1901 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.1831 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.1356 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_50.log
+
+### iteration 52/60 | wallclock=2026-04-22T06:38:55 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.180 | returncode=0
+log_name=lmbench_roguard_off_iter_52.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1345 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1775 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1680 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0018 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1448 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1838 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 419.6429 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5707.0000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9970.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.90
+4 9.27
+8 9.52
+16 11.48
+32 12.94
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.830
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1894 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.4373 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.2414 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_52.log
+
+### iteration 54/60 | wallclock=2026-04-22T06:50:27 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.170 | returncode=0
+log_name=lmbench_roguard_off_iter_54.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1339 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1783 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1648 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0048 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1479 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1825 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 411.2857 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5695.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9768.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.92
+4 9.05
+8 9.84
+16 11.34
+32 12.75
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 7.720
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 12
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1905 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.3553 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.1947 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_54.log
+
+### iteration 56/60 | wallclock=2026-04-22T07:02:03 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.180 | returncode=0
+log_name=lmbench_roguard_off_iter_56.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1625 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1792 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1644 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0448 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1323 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1843 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 390.4286 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5343.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 10646.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.89
+4 9.06
+8 9.89
+16 13.41
+32 13.05
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.472
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 12
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1886 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.1384 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.1935 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_56.log
+
+### iteration 58/60 | wallclock=2026-04-22T07:13:43 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.180 | returncode=0
+log_name=lmbench_roguard_off_iter_58.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1339 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1964 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1983 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0205 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1147 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1814 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 409.5714 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 7146.3333 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 9421.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.93
+4 9.10
+8 9.67
+16 13.32
+32 13.06
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.510
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1898 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.1603 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.2637 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_58.log
+
+### iteration 60/60 | wallclock=2026-04-22T07:27:30 | mode=off | cmdline="roguard=off" | boot_uptime_sec=180.180 | returncode=0
+log_name=lmbench_roguard_off_iter_60.log
+repeats=1
+testfile=/data/local/tmp/lmbench/tmp/lmbench_testfile (64 MiB)
+hello_prog=/tmp/hello
+pin_cpu=4
+pin_mask=0x10
+syscall_enough_us=300000
+syscall_repetitions=11
+stability_enough_us=300000
+stability_repetitions=11
+
+=== lat_syscall null [run 1/1] ===
+Simple syscall: 0.1625 microseconds
+
+=== lat_syscall read [run 1/1] ===
+Simple read: 0.1783 microseconds
+
+=== lat_syscall write [run 1/1] ===
+Simple write: 0.1643 microseconds
+
+=== lat_syscall open [run 1/1] ===
+Simple open/close: 2.0985 microseconds
+
+=== lat_syscall stat [run 1/1] ===
+Simple stat: 1.1373 microseconds
+
+=== lat_syscall fstat [run 1/1] ===
+Simple fstat: 0.1846 microseconds
+
+=== lat_proc fork [run 1/1] ===
+Process fork+exit: 377.0000 microseconds
+
+=== lat_proc exec [run 1/1] ===
+Process fork+execve: 5756.5000 microseconds
+
+=== lat_proc shell [run 1/1] ===
+Process fork+/bin/sh -c: 10169.0000 microseconds
+
+=== lat_ctx -s 0 2 4 8 16 32 [run 1/1] ===
+
+"size=0k ovr=0.64
+2 3.92
+4 9.04
+8 9.58
+16 11.30
+32 13.08
+
+=== lat_mmap 512k [run 1/1] ===
+0.524288 8.152
+
+=== lat_mmap 1m [run 1/1] ===
+1.048576 14
+
+=== lat_pagefault [run 1/1] ===
+Pagefaults on /data/local/tmp/lmbench/tmp/lmbench_testfile: 0.1900 microseconds
+
+=== lat_pipe [run 1/1] ===
+Pipe latency: 9.1810 microseconds
+
+=== lat_unix [run 1/1] ===
+AF_UNIX sock stream latency: 11.1785 microseconds
+[done] log saved to /data/local/tmp/lmbench/lmbench_roguard_off_iter_60.log

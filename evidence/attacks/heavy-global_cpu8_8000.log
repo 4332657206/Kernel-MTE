@@ -1,0 +1,588 @@
+[ 2055.227085] roguard: t_flush seq=55674 src=local_all range=[0x0-0x0) ts_ns=2054900896631 debounce_ms=10
+[ 2055.230391] roguard: t_flush seq=55675 src=local_all range=[0x0-0x0) ts_ns=2054904203598 debounce_ms=10
+[ 2055.246444] roguard: t_check seq=55675 src=local_all range=[0x0-0x0) ts_ns=2054920256576 delta_from_flush_ns=16052978
+[ 2055.250512] roguard: t_flush seq=55676 src=local_all range=[0x0-0x0) ts_ns=2054924322494 debounce_ms=10
+[ 2055.263464] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2055.272056] roguard: t_check seq=55676 src=local_all range=[0x0-0x0) ts_ns=2054945869491 delta_from_flush_ns=21546997
+[ 2055.274459] roguard: t_flush seq=55677 src=local_all range=[0x0-0x0) ts_ns=2054948270492 debounce_ms=10
+[ 2055.278405] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2055.290538] roguard: t_check seq=55677 src=local_all range=[0x0-0x0) ts_ns=2054964350163 delta_from_flush_ns=16079671
+[ 2055.291765] roguard: t_flush seq=55678 src=local_all range=[0x0-0x0) ts_ns=2054965576360 debounce_ms=10
+[ 2055.299322] [ex] replay: pte_write ts_ns=2054973135767 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2055.320389] roguard: detect seq=55677 src=local_all ts_ns=2054994200505 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2055.339346] [ex] replay: target_write ts_ns=2055013159327 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2055.354381] roguard: t_check seq=55678 src=local_all range=[0x0-0x0) ts_ns=2055028194483 delta_from_flush_ns=62618123
+[ 2055.367748] [ex] replay: pte_restore ts_ns=2055041562484 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---
+[ 2067.706596] roguard: t_flush seq=55803 src=local_all range=[0x0-0x0) ts_ns=2067380408071 debounce_ms=10
+[ 2067.708399] roguard: t_flush seq=55804 src=local_all range=[0x0-0x0) ts_ns=2067382209585 debounce_ms=10
+[ 2067.730382] roguard: t_flush seq=55805 src=local_all range=[0x0-0x0) ts_ns=2067404193594 debounce_ms=10
+[ 2067.730381] roguard: t_check seq=55804 src=local_all range=[0x0-0x0) ts_ns=2067404193065 delta_from_flush_ns=21983480
+[ 2067.734421] roguard: t_flush seq=55806 src=local_all range=[0x0-0x0) ts_ns=2067408233226 debounce_ms=10
+[ 2067.737111] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2067.758110] roguard: t_check seq=55806 src=local_all range=[0x0-0x0) ts_ns=2067431921825 delta_from_flush_ns=23688599
+[ 2067.759551] roguard: t_flush seq=55807 src=local_all range=[0x0-0x0) ts_ns=2067433362092 debounce_ms=10
+[ 2067.766773] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2067.780575] roguard: t_check seq=55807 src=local_all range=[0x0-0x0) ts_ns=2067454388500 delta_from_flush_ns=21026408
+[ 2067.782409] roguard: t_flush seq=55808 src=local_all range=[0x0-0x0) ts_ns=2067456221019 debounce_ms=10
+[ 2067.787879] [ex] replay: pte_write ts_ns=2067461693757 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2067.797655] [ex] replay: target_write ts_ns=2067471466665 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2067.809277] roguard: detect seq=55807 src=local_all ts_ns=2067483089794 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2067.818781] [ex] replay: pte_restore ts_ns=2067492593985 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2067.872425] roguard: t_check seq=55808 src=local_all range=[0x0-0x0) ts_ns=2067546234488 delta_from_flush_ns=90013469
+---
+[ 2077.182403] roguard: t_flush seq=55915 src=local_all range=[0x0-0x0) ts_ns=2076856215775 debounce_ms=10
+[ 2077.182656] roguard: t_flush seq=55916 src=local_all range=[0x0-0x0) ts_ns=2076856468908 debounce_ms=10
+[ 2077.202638] roguard: t_check seq=55916 src=local_all range=[0x0-0x0) ts_ns=2076876451248 delta_from_flush_ns=19982340
+[ 2077.224198] roguard: t_check seq=55916 src=local_all range=[0x0-0x0) ts_ns=2076898012446 delta_from_flush_ns=41543538
+[ 2077.224267] roguard: t_flush seq=55917 src=local_all range=[0x0-0x0) ts_ns=2076898079504 debounce_ms=10
+[ 2077.226344] roguard: t_flush seq=55918 src=local_all range=[0x0-0x0) ts_ns=2076900157140 debounce_ms=10
+[ 2077.228864] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2077.228927] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2077.228934] [ex] replay: pte_write ts_ns=2076902748856 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2077.235491] roguard: detect seq=55916 src=local_all ts_ns=2076909304764 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2077.238400] [ex] replay: target_write ts_ns=2076912214106 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2077.238417] [ex] replay: pte_restore ts_ns=2076912231929 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2077.327140] roguard: t_check seq=55918 src=local_all range=[0x0-0x0) ts_ns=2077000953690 delta_from_flush_ns=100796550
+---
+[ 2087.431942] roguard: t_flush seq=56043 src=local_all range=[0x0-0x0) ts_ns=2087105754761 debounce_ms=10
+[ 2087.431962] roguard: t_flush seq=56044 src=local_all range=[0x0-0x0) ts_ns=2087105775024 debounce_ms=10
+[ 2087.431983] roguard: t_flush seq=56045 src=local_all range=[0x0-0x0) ts_ns=2087105795654 debounce_ms=10
+[ 2087.446367] roguard: t_check seq=56045 src=local_all range=[0x0-0x0) ts_ns=2087120180379 delta_from_flush_ns=14384725
+[ 2087.462912] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2087.484686] roguard: t_check seq=56045 src=local_all range=[0x0-0x0) ts_ns=2087158500448 delta_from_flush_ns=52704794
+[ 2087.485035] roguard: t_flush seq=56046 src=local_all range=[0x0-0x0) ts_ns=2087158847494 debounce_ms=10
+[ 2087.502274] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2087.502280] [ex] replay: pte_write ts_ns=2087176095011 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2087.511682] [ex] replay: target_write ts_ns=2087185494507 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2087.512586] roguard: detect seq=56045 src=local_all ts_ns=2087186399862 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2087.521786] [ex] replay: pte_restore ts_ns=2087195601196 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2087.577094] roguard: t_check seq=56046 src=local_all range=[0x0-0x0) ts_ns=2087250908488 delta_from_flush_ns=92060994
+---
+[ 2097.017235] roguard: t_flush seq=56190 src=local_all range=[0x0-0x0) ts_ns=2096691048263 debounce_ms=10
+[ 2097.018355] roguard: t_flush seq=56191 src=local_all range=[0x0-0x0) ts_ns=2096692166753 debounce_ms=10
+[ 2097.038271] roguard: t_check seq=56191 src=local_all range=[0x0-0x0) ts_ns=2096712084762 delta_from_flush_ns=19918009
+[ 2097.058339] roguard: t_check seq=56191 src=local_all range=[0x0-0x0) ts_ns=2096732152308 delta_from_flush_ns=39985555
+[ 2097.058353] roguard: t_flush seq=56192 src=local_all range=[0x0-0x0) ts_ns=2096732165736 debounce_ms=10
+[ 2097.061835] roguard: t_flush seq=56193 src=local_all range=[0x0-0x0) ts_ns=2096735648076 debounce_ms=10
+[ 2097.062153] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2097.062261] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2097.062268] [ex] replay: pte_write ts_ns=2096736082850 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2097.066741] roguard: detect seq=56191 src=local_all ts_ns=2096740554652 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2097.071699] [ex] replay: target_write ts_ns=2096745513555 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2097.071717] [ex] replay: pte_restore ts_ns=2096745531702 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2097.157809] roguard: t_check seq=56193 src=local_all range=[0x0-0x0) ts_ns=2096831623133 delta_from_flush_ns=95975057
+---
+[ 2107.722970] roguard: t_flush seq=56349 src=local_all range=[0x0-0x0) ts_ns=2107396782277 debounce_ms=10
+[ 2107.722995] roguard: t_flush seq=56350 src=local_all range=[0x0-0x0) ts_ns=2107396807586 debounce_ms=10
+[ 2107.758842] roguard: t_check seq=56350 src=local_all range=[0x0-0x0) ts_ns=2107432655365 delta_from_flush_ns=35847779
+[ 2107.758870] roguard: t_flush seq=56351 src=local_all range=[0x0-0x0) ts_ns=2107432682464 debounce_ms=10
+[ 2107.759196] roguard: t_flush seq=56352 src=local_all range=[0x0-0x0) ts_ns=2107433008514 debounce_ms=10
+[ 2107.763080] roguard: t_flush seq=56353 src=local_all range=[0x0-0x0) ts_ns=2107436891896 debounce_ms=10
+[ 2107.765373] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2107.765409] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2107.765417] [ex] replay: pte_write ts_ns=2107439232432 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2107.774882] [ex] replay: target_write ts_ns=2107448695851 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2107.780078] roguard: t_check seq=56353 src=local_all range=[0x0-0x0) ts_ns=2107453891652 delta_from_flush_ns=16999756
+[ 2107.780813] roguard: t_flush seq=56354 src=local_all range=[0x0-0x0) ts_ns=2107454625051 debounce_ms=10
+[ 2107.790640] [ex] replay: pte_restore ts_ns=2107464455454 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2107.800564] roguard: t_check seq=56354 src=local_all range=[0x0-0x0) ts_ns=2107474378102 delta_from_flush_ns=19753051
+---
+[ 2119.855071] roguard: t_flush seq=56982 src=local_all range=[0x0-0x0) ts_ns=2119528883073 debounce_ms=10
+[ 2119.855102] roguard: t_flush seq=56983 src=local_all range=[0x0-0x0) ts_ns=2119528913590 debounce_ms=10
+[ 2119.870731] roguard: t_check seq=56983 src=local_all range=[0x0-0x0) ts_ns=2119544544612 delta_from_flush_ns=15631022
+[ 2119.872940] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2119.898295] roguard: t_check seq=56983 src=local_all range=[0x0-0x0) ts_ns=2119572108903 delta_from_flush_ns=43195313
+[ 2119.899685] roguard: t_flush seq=56984 src=local_all range=[0x0-0x0) ts_ns=2119573497290 debounce_ms=10
+[ 2119.901588] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2119.918394] roguard: t_check seq=56984 src=local_all range=[0x0-0x0) ts_ns=2119592207251 delta_from_flush_ns=18709961
+[ 2119.924361] roguard: t_flush seq=56985 src=local_all range=[0x0-0x0) ts_ns=2119598173437 debounce_ms=10
+[ 2119.924399] roguard: t_flush seq=56986 src=local_all range=[0x0-0x0) ts_ns=2119598210343 debounce_ms=10
+[ 2119.928468] [ex] replay: pte_write ts_ns=2119602282771 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2119.937571] [ex] replay: target_write ts_ns=2119611385026 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2119.944096] roguard: detect seq=56984 src=local_all ts_ns=2119617907853 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2119.954944] [ex] replay: pte_restore ts_ns=2119628758764 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2119.964433] roguard: t_check seq=56986 src=local_all range=[0x0-0x0) ts_ns=2119638245906 delta_from_flush_ns=40035563
+---
+[ 2129.976291] roguard: t_flush seq=57128 src=local_all range=[0x0-0x0) ts_ns=2129650102641 debounce_ms=10
+[ 2129.978476] roguard: t_flush seq=57129 src=local_all range=[0x0-0x0) ts_ns=2129652287252 debounce_ms=10
+[ 2129.994504] roguard: t_check seq=57129 src=local_all range=[0x0-0x0) ts_ns=2129668317363 delta_from_flush_ns=16030111
+[ 2130.002462] roguard: t_flush seq=57130 src=local_all range=[0x0-0x0) ts_ns=2129676273825 debounce_ms=10
+[ 2130.011861] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2130.022452] roguard: t_check seq=57130 src=local_all range=[0x0-0x0) ts_ns=2129696263367 delta_from_flush_ns=19989542
+[ 2130.027096] roguard: t_flush seq=57131 src=local_all range=[0x0-0x0) ts_ns=2129700907614 debounce_ms=10
+[ 2130.034378] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2130.038423] roguard: t_flush seq=57132 src=local_all range=[0x0-0x0) ts_ns=2129712235413 debounce_ms=10
+[ 2130.054405] roguard: t_check seq=57132 src=local_all range=[0x0-0x0) ts_ns=2129728217428 delta_from_flush_ns=15982015
+[ 2130.055592] roguard: t_flush seq=57133 src=local_all range=[0x0-0x0) ts_ns=2129729403911 debounce_ms=10
+[ 2130.055709] [ex] replay: pte_write ts_ns=2129729523947 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2130.062471] roguard: t_flush seq=57134 src=local_all range=[0x0-0x0) ts_ns=2129736282776 debounce_ms=10
+[ 2130.065240] roguard: detect seq=57132 src=local_all ts_ns=2129739051982 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2130.065300] [ex] replay: target_write ts_ns=2129739114197 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2130.065320] [ex] replay: pte_restore ts_ns=2129739135519 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2130.160213] roguard: t_check seq=57134 src=local_all range=[0x0-0x0) ts_ns=2129834024801 delta_from_flush_ns=97742025
+---
+[ 2142.715822] roguard: t_flush seq=57408 src=local_all range=[0x0-0x0) ts_ns=2142389633613 debounce_ms=10
+[ 2142.717390] roguard: t_flush seq=57409 src=local_all range=[0x0-0x0) ts_ns=2142391201199 debounce_ms=10
+[ 2142.738954] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2142.742399] roguard: t_check seq=57409 src=local_all range=[0x0-0x0) ts_ns=2142416211697 delta_from_flush_ns=25010498
+[ 2142.742435] roguard: t_flush seq=57410 src=local_all range=[0x0-0x0) ts_ns=2142416247586 debounce_ms=10
+[ 2142.746636] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2142.758440] roguard: t_check seq=57410 src=local_all range=[0x0-0x0) ts_ns=2142432253282 delta_from_flush_ns=16005696
+[ 2142.759551] roguard: t_flush seq=57411 src=local_all range=[0x0-0x0) ts_ns=2142433362698 debounce_ms=10
+[ 2142.759576] roguard: t_flush seq=57412 src=local_all range=[0x0-0x0) ts_ns=2142433387722 debounce_ms=10
+[ 2142.766932] [ex] replay: pte_write ts_ns=2142440747260 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2142.776524] [ex] replay: target_write ts_ns=2142450336616 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2142.789155] roguard: detect seq=57410 src=local_all ts_ns=2142462967394 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2142.797891] [ex] replay: pte_restore ts_ns=2142471705797 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2142.808186] roguard: t_check seq=57412 src=local_all range=[0x0-0x0) ts_ns=2142482000393 delta_from_flush_ns=48612671
+---
+[ 2151.978421] roguard: t_flush seq=57549 src=local_all range=[0x0-0x0) ts_ns=2151652233349 debounce_ms=10
+[ 2151.978444] roguard: t_flush seq=57550 src=local_all range=[0x0-0x0) ts_ns=2151652256827 debounce_ms=10
+[ 2151.993496] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2151.994355] roguard: t_check seq=57550 src=local_all range=[0x0-0x0) ts_ns=2151668168855 delta_from_flush_ns=15912028
+[ 2151.994409] roguard: t_flush seq=57551 src=local_all range=[0x0-0x0) ts_ns=2151668221874 debounce_ms=10
+[ 2152.014307] roguard: t_check seq=57551 src=local_all range=[0x0-0x0) ts_ns=2151688121329 delta_from_flush_ns=19899455
+[ 2152.015271] roguard: t_flush seq=57552 src=local_all range=[0x0-0x0) ts_ns=2151689083853 debounce_ms=10
+[ 2152.015460] roguard: t_flush seq=57553 src=local_all range=[0x0-0x0) ts_ns=2151689272411 debounce_ms=10
+[ 2152.015984] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2152.015993] [ex] replay: pte_write ts_ns=2151689808015 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2152.025688] [ex] replay: target_write ts_ns=2151699502758 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2152.025709] [ex] replay: pte_restore ts_ns=2151699523876 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2152.030766] roguard: t_check seq=57553 src=local_all range=[0x0-0x0) ts_ns=2151704579662 delta_from_flush_ns=15307251
+---
+[ 2162.968329] roguard: t_flush seq=58127 src=local_all range=[0x0-0x0) ts_ns=2162642140947 debounce_ms=10
+[ 2162.982416] roguard: t_flush seq=58128 src=local_all range=[0x0-0x0) ts_ns=2162656228024 debounce_ms=10
+[ 2162.997774] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2163.003471] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2163.005302] roguard: t_check seq=58128 src=local_all range=[0x0-0x0) ts_ns=2162679114742 delta_from_flush_ns=22886718
+[ 2163.012795] [ex] replay: pte_write ts_ns=2162686609941 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2163.013075] roguard: t_flush seq=58129 src=local_all range=[0x0-0x0) ts_ns=2162686882646 debounce_ms=10
+[ 2163.022121] roguard: t_flush seq=58130 src=local_all range=[0x0-0x0) ts_ns=2162695932654 debounce_ms=10
+[ 2163.022489] [ex] replay: target_write ts_ns=2162696303789 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2163.022503] [ex] replay: pte_restore ts_ns=2162696318600 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2163.041573] roguard: t_check seq=58130 src=local_all range=[0x0-0x0) ts_ns=2162715387407 delta_from_flush_ns=19454753
+---
+[ 2179.070431] roguard: t_flush seq=58971 src=local_all range=[0x0-0x0) ts_ns=2178744242843 debounce_ms=10
+[ 2179.076474] roguard: t_flush seq=58972 src=local_all range=[0x0-0x0) ts_ns=2178750285730 debounce_ms=10
+[ 2179.078382] roguard: t_flush seq=58973 src=local_all range=[0x0-0x0) ts_ns=2178752193526 debounce_ms=10
+[ 2179.094446] roguard: t_check seq=58973 src=local_all range=[0x0-0x0) ts_ns=2178768258997 delta_from_flush_ns=16065471
+[ 2179.097341] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2179.116245] roguard: t_check seq=58973 src=local_all range=[0x0-0x0) ts_ns=2178790058761 delta_from_flush_ns=37865235
+[ 2179.117627] roguard: t_flush seq=58974 src=local_all range=[0x0-0x0) ts_ns=2178791437138 debounce_ms=10
+[ 2179.125427] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2179.135975] roguard: t_check seq=58974 src=local_all range=[0x0-0x0) ts_ns=2178809789474 delta_from_flush_ns=18352336
+[ 2179.136036] roguard: t_flush seq=58975 src=local_all range=[0x0-0x0) ts_ns=2178809847905 debounce_ms=10
+[ 2179.146804] roguard: t_flush seq=58976 src=local_all range=[0x0-0x0) ts_ns=2178820615849 debounce_ms=10
+[ 2179.147051] [ex] replay: pte_write ts_ns=2178820866012 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2179.156496] [ex] replay: target_write ts_ns=2178830310754 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2179.170362] roguard: t_check seq=58976 src=local_all range=[0x0-0x0) ts_ns=2178844174239 delta_from_flush_ns=23558390
+[ 2179.170914] roguard: t_flush seq=58977 src=local_all range=[0x0-0x0) ts_ns=2178844726404 debounce_ms=10
+[ 2179.177986] [ex] replay: pte_restore ts_ns=2178851800785 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2179.187471] roguard: t_check seq=58977 src=local_all range=[0x0-0x0) ts_ns=2178861284550 delta_from_flush_ns=16558146
+---
+[ 2192.024218] roguard: t_flush seq=59651 src=local_all range=[0x0-0x0) ts_ns=2191698029551 debounce_ms=10
+[ 2192.026526] roguard: t_flush seq=59652 src=local_all range=[0x0-0x0) ts_ns=2191700338389 debounce_ms=10
+[ 2192.046336] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2192.046686] roguard: t_check seq=59652 src=local_all range=[0x0-0x0) ts_ns=2191720499481 delta_from_flush_ns=20161092
+[ 2192.066325] roguard: t_check seq=59652 src=local_all range=[0x0-0x0) ts_ns=2191740138113 delta_from_flush_ns=39799724
+[ 2192.070375] roguard: t_flush seq=59653 src=local_all range=[0x0-0x0) ts_ns=2191744187592 debounce_ms=10
+[ 2192.075775] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2192.085045] roguard: t_check seq=59653 src=local_all range=[0x0-0x0) ts_ns=2191758858653 delta_from_flush_ns=14671061
+[ 2192.085858] roguard: t_flush seq=59654 src=local_all range=[0x0-0x0) ts_ns=2191759668712 debounce_ms=10
+[ 2192.094801] [ex] replay: pte_write ts_ns=2191768616669 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2192.104262] [ex] replay: target_write ts_ns=2191778074311 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2192.104286] [ex] replay: pte_restore ts_ns=2191778101573 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2192.165819] roguard: t_check seq=59654 src=local_all range=[0x0-0x0) ts_ns=2191839632660 delta_from_flush_ns=79963948
+---
+[ 2201.538665] roguard: t_flush seq=60157 src=local_all range=[0x0-0x0) ts_ns=2201212477066 debounce_ms=10
+[ 2201.542382] roguard: t_flush seq=60158 src=local_all range=[0x0-0x0) ts_ns=2201216194392 debounce_ms=10
+[ 2201.544593] roguard: t_flush seq=60159 src=local_all range=[0x0-0x0) ts_ns=2201218405126 debounce_ms=10
+[ 2201.551199] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2201.559008] roguard: t_check seq=60159 src=local_all range=[0x0-0x0) ts_ns=2201232821141 delta_from_flush_ns=14416015
+[ 2201.567828] roguard: t_flush seq=60160 src=local_all range=[0x0-0x0) ts_ns=2201241639948 debounce_ms=10
+[ 2201.570433] roguard: t_flush seq=60161 src=local_all range=[0x0-0x0) ts_ns=2201244245458 debounce_ms=10
+[ 2201.582429] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2201.586415] roguard: t_check seq=60161 src=local_all range=[0x0-0x0) ts_ns=2201260228246 delta_from_flush_ns=15982788
+[ 2201.602837] roguard: t_check seq=60161 src=local_all range=[0x0-0x0) ts_ns=2201276650609 delta_from_flush_ns=32405151
+[ 2201.607539] [ex] replay: pte_write ts_ns=2201281354548 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2201.610089] roguard: t_flush seq=60162 src=local_all range=[0x0-0x0) ts_ns=2201283900853 debounce_ms=10
+[ 2201.610089] roguard: t_flush seq=60163 src=local_all range=[0x0-0x0) ts_ns=2201283901220 debounce_ms=10
+[ 2201.617206] [ex] replay: target_write ts_ns=2201291019668 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2201.617455] roguard: detect seq=60161 src=local_all ts_ns=2201291267349 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2201.622739] roguard: t_check seq=60162 src=local_all range=[0x0-0x0) ts_ns=2201296552058 delta_from_flush_ns=12651205
+[ 2201.655871] [ex] replay: pte_restore ts_ns=2201329686539 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---
+[ 2214.770527] roguard: t_flush seq=60310 src=local_all range=[0x0-0x0) ts_ns=2214444339987 debounce_ms=10
+[ 2214.770560] roguard: t_flush seq=60311 src=local_all range=[0x0-0x0) ts_ns=2214444372458 debounce_ms=10
+[ 2214.770577] roguard: t_flush seq=60312 src=local_all range=[0x0-0x0) ts_ns=2214444389182 debounce_ms=10
+[ 2214.774250] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2214.774290] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2214.774296] [ex] replay: pte_write ts_ns=2214448111716 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2214.780292] roguard: detect seq=60309 src=local_all ts_ns=2214454104392 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2214.783893] [ex] replay: target_write ts_ns=2214457707500 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2214.783912] [ex] replay: pte_restore ts_ns=2214457727316 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2214.882417] roguard: t_check seq=60312 src=local_all range=[0x0-0x0) ts_ns=2214556231345 delta_from_flush_ns=111842163
+---
+[ 2224.095948] roguard: t_flush seq=60445 src=local_all range=[0x0-0x0) ts_ns=2223769760158 debounce_ms=10
+[ 2224.096141] roguard: t_flush seq=60446 src=local_all range=[0x0-0x0) ts_ns=2223769953477 debounce_ms=10
+[ 2224.102352] roguard: t_flush seq=60447 src=local_all range=[0x0-0x0) ts_ns=2223776164251 debounce_ms=10
+[ 2224.109292] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2224.122416] roguard: t_check seq=60447 src=local_all range=[0x0-0x0) ts_ns=2223796228786 delta_from_flush_ns=20064535
+[ 2224.123754] roguard: t_flush seq=60448 src=local_all range=[0x0-0x0) ts_ns=2223797566188 debounce_ms=10
+[ 2224.128412] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2224.138466] roguard: t_check seq=60448 src=local_all range=[0x0-0x0) ts_ns=2223812280055 delta_from_flush_ns=14713867
+[ 2224.138667] roguard: t_flush seq=60449 src=local_all range=[0x0-0x0) ts_ns=2223812479478 debounce_ms=10
+[ 2224.145766] [ex] replay: pte_write ts_ns=2223819581569 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2224.155331] [ex] replay: target_write ts_ns=2223829143133 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2224.158113] roguard: detect seq=60448 src=local_all ts_ns=2223831926092 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2224.165368] [ex] replay: pte_restore ts_ns=2223839183213 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2224.240346] roguard: t_check seq=60449 src=local_all range=[0x0-0x0) ts_ns=2223914159735 delta_from_flush_ns=101680257
+---
+[ 2234.234478] roguard: t_flush seq=60576 src=local_all range=[0x0-0x0) ts_ns=2233908290355 debounce_ms=10
+[ 2234.234797] roguard: t_flush seq=60577 src=local_all range=[0x0-0x0) ts_ns=2233908608877 debounce_ms=10
+[ 2234.250791] roguard: t_check seq=60577 src=local_all range=[0x0-0x0) ts_ns=2233924603587 delta_from_flush_ns=15994710
+[ 2234.252660] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2234.266798] roguard: t_check seq=60577 src=local_all range=[0x0-0x0) ts_ns=2233940611074 delta_from_flush_ns=32002197
+[ 2234.274119] roguard: t_flush seq=60578 src=local_all range=[0x0-0x0) ts_ns=2233947932079 debounce_ms=10
+[ 2234.274157] roguard: t_flush seq=60579 src=local_all range=[0x0-0x0) ts_ns=2233947969513 debounce_ms=10
+[ 2234.281075] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2234.286805] roguard: t_check seq=60579 src=local_all range=[0x0-0x0) ts_ns=2233960617666 delta_from_flush_ns=12648153
+[ 2234.290382] roguard: t_flush seq=60580 src=local_all range=[0x0-0x0) ts_ns=2233964193838 debounce_ms=10
+[ 2234.306406] roguard: t_check seq=60580 src=local_all range=[0x0-0x0) ts_ns=2233980219473 delta_from_flush_ns=16025635
+[ 2234.312344] [ex] replay: pte_write ts_ns=2233986159577 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2234.312368] roguard: t_flush seq=60581 src=local_all range=[0x0-0x0) ts_ns=2233986180736 debounce_ms=10
+[ 2234.322071] roguard: detect seq=60580 src=local_all ts_ns=2233995884186 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2234.343936] [ex] replay: target_write ts_ns=2234017748037 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2234.354536] roguard: t_check seq=60581 src=local_all range=[0x0-0x0) ts_ns=2234028350780 delta_from_flush_ns=42170044
+[ 2234.370393] [ex] replay: pte_restore ts_ns=2234044208283 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---
+[ 2244.020958] roguard: t_flush seq=60719 src=local_all range=[0x0-0x0) ts_ns=2243694770991 debounce_ms=10
+[ 2244.022394] roguard: t_flush seq=60720 src=local_all range=[0x0-0x0) ts_ns=2243696207148 debounce_ms=10
+[ 2244.046710] roguard: t_check seq=60720 src=local_all range=[0x0-0x0) ts_ns=2243720524816 delta_from_flush_ns=24317668
+[ 2244.051554] roguard: t_flush seq=60721 src=local_all range=[0x0-0x0) ts_ns=2243725367549 debounce_ms=10
+[ 2244.053772] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2244.064141] roguard: t_check seq=60721 src=local_all range=[0x0-0x0) ts_ns=2243737956091 delta_from_flush_ns=12588542
+[ 2244.064999] roguard: t_flush seq=60722 src=local_all range=[0x0-0x0) ts_ns=2243738811885 debounce_ms=10
+[ 2244.098392] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2244.103866] roguard: t_check seq=60722 src=local_all range=[0x0-0x0) ts_ns=2243777681432 delta_from_flush_ns=38869547
+[ 2244.104914] roguard: t_flush seq=60723 src=local_all range=[0x0-0x0) ts_ns=2243778727534 debounce_ms=10
+[ 2244.112984] [ex] replay: pte_write ts_ns=2243786799800 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2244.122627] [ex] replay: target_write ts_ns=2243796439896 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2244.124435] roguard: detect seq=60722 src=local_all ts_ns=2243798245967 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2244.134414] [ex] replay: pte_restore ts_ns=2243808230016 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2244.188321] roguard: t_check seq=60723 src=local_all range=[0x0-0x0) ts_ns=2243862135534 delta_from_flush_ns=83408000
+---
+[ 2255.966892] roguard: t_flush seq=60931 src=local_all range=[0x0-0x0) ts_ns=2255640705445 debounce_ms=10
+[ 2255.970407] roguard: t_flush seq=60932 src=local_all range=[0x0-0x0) ts_ns=2255644219972 debounce_ms=10
+[ 2255.982433] roguard: t_check seq=60932 src=local_all range=[0x0-0x0) ts_ns=2255656247193 delta_from_flush_ns=12027221
+[ 2255.983572] roguard: t_flush seq=60933 src=local_all range=[0x0-0x0) ts_ns=2255657384848 debounce_ms=10
+[ 2255.983923] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2255.983978] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2255.983986] [ex] replay: pte_write ts_ns=2255657801433 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2255.993422] [ex] replay: target_write ts_ns=2255667237346 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2256.004284] roguard: detect seq=60932 src=local_all ts_ns=2255678096233 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2256.014054] [ex] replay: pte_restore ts_ns=2255687870077 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2256.022082] roguard: t_check seq=60933 src=local_all range=[0x0-0x0) ts_ns=2255695895997 delta_from_flush_ns=38511149
+---
+[ 2264.335276] roguard: t_flush seq=61050 src=local_all range=[0x0-0x0) ts_ns=2264009089279 debounce_ms=10
+[ 2264.338402] roguard: t_flush seq=61051 src=local_all range=[0x0-0x0) ts_ns=2264012213913 debounce_ms=10
+[ 2264.358362] roguard: t_check seq=61051 src=local_all range=[0x0-0x0) ts_ns=2264032169561 delta_from_flush_ns=19955648
+[ 2264.358405] roguard: t_flush seq=61052 src=local_all range=[0x0-0x0) ts_ns=2264032218714 debounce_ms=10
+[ 2264.359084] roguard: t_flush seq=61053 src=local_all range=[0x0-0x0) ts_ns=2264032896571 debounce_ms=10
+[ 2264.359602] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[ 2264.359678] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[ 2264.359686] [ex] replay: pte_write ts_ns=2264033502243 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[ 2264.366527] roguard: detect seq=61051 src=local_all ts_ns=2264040340541 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[ 2264.369377] [ex] replay: target_write ts_ns=2264043191940 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[ 2264.369398] [ex] replay: pte_restore ts_ns=2264043213709 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[ 2264.458407] roguard: t_check seq=61053 src=local_all range=[0x0-0x0) ts_ns=2264132221441 delta_from_flush_ns=99324870
+---
+[  333.826530] roguard: t_flush seq=7551 src=local_all range=[0x0-0x0) ts_ns=333501026651 debounce_ms=10
+[  333.828380] roguard: t_flush seq=7552 src=local_all range=[0x0-0x0) ts_ns=333502876220 debounce_ms=10
+[  333.849620] roguard: t_check seq=7552 src=local_all range=[0x0-0x0) ts_ns=333524118204 delta_from_flush_ns=21241984
+[  333.857696] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  333.876859] roguard: t_check seq=7552 src=local_all range=[0x0-0x0) ts_ns=333551356933 delta_from_flush_ns=48480713
+[  333.877068] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  333.878306] roguard: t_flush seq=7553 src=local_all range=[0x0-0x0) ts_ns=333552802123 debounce_ms=10
+[  333.878339] roguard: t_flush seq=7554 src=local_all range=[0x0-0x0) ts_ns=333552834431 debounce_ms=10
+[  333.894120] roguard: t_check seq=7554 src=local_all range=[0x0-0x0) ts_ns=333568617227 delta_from_flush_ns=15782796
+[  333.897406] [ex] replay: pte_write ts_ns=333571905435 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  333.897690] roguard: t_flush seq=7555 src=local_all range=[0x0-0x0) ts_ns=333572186807 debounce_ms=10
+[  333.907380] roguard: detect seq=7554 src=local_all ts_ns=333581877278 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  333.926936] [ex] replay: target_write ts_ns=333601433959 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  333.930176] roguard: t_check seq=7555 src=local_all range=[0x0-0x0) ts_ns=333604674397 delta_from_flush_ns=32487590
+[  333.944301] [ex] replay: pte_restore ts_ns=333618800455 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---
+[  357.859641] roguard: t_flush seq=7642 src=local_all range=[0x0-0x0) ts_ns=357534137909 debounce_ms=10
+[  357.861675] roguard: t_flush seq=7643 src=local_all range=[0x0-0x0) ts_ns=357536172740 debounce_ms=10
+[  357.861702] roguard: t_flush seq=7644 src=local_all range=[0x0-0x0) ts_ns=357536199067 debounce_ms=10
+[  357.878030] roguard: t_check seq=7644 src=local_all range=[0x0-0x0) ts_ns=357552527110 delta_from_flush_ns=16328043
+[  357.883402] roguard: t_flush seq=7645 src=local_all range=[0x0-0x0) ts_ns=357557898977 debounce_ms=10
+[  357.887628] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  357.898060] roguard: t_check seq=7645 src=local_all range=[0x0-0x0) ts_ns=357572557343 delta_from_flush_ns=14658366
+[  357.903062] roguard: t_flush seq=7646 src=local_all range=[0x0-0x0) ts_ns=357577558767 debounce_ms=10
+[  357.907618] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  357.907626] [ex] replay: pte_write ts_ns=357582125662 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  357.917174] [ex] replay: target_write ts_ns=357591670950 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  357.920489] roguard: detect seq=7645 src=local_all ts_ns=357594984793 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  357.926007] [ex] replay: pte_restore ts_ns=357600507213 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  358.009686] roguard: t_check seq=7646 src=local_all range=[0x0-0x0) ts_ns=357684182628 delta_from_flush_ns=106623861
+---
+[  365.000198] roguard: t_flush seq=7739 src=local_all range=[0x0-0x0) ts_ns=364674692926 debounce_ms=10
+[  365.003140] roguard: t_flush seq=7740 src=local_all range=[0x0-0x0) ts_ns=364677637181 debounce_ms=10
+[  365.021669] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  365.029879] roguard: t_check seq=7740 src=local_all range=[0x0-0x0) ts_ns=364704375950 delta_from_flush_ns=26738769
+[  365.029917] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  365.031482] roguard: t_flush seq=7741 src=local_all range=[0x0-0x0) ts_ns=364705978611 debounce_ms=10
+[  365.045821] roguard: t_check seq=7741 src=local_all range=[0x0-0x0) ts_ns=364720318699 delta_from_flush_ns=14340088
+[  365.053895] roguard: t_flush seq=7742 src=local_all range=[0x0-0x0) ts_ns=364728391941 debounce_ms=10
+[  365.060515] [ex] replay: pte_write ts_ns=364735014500 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  365.060963] roguard: t_flush seq=7743 src=local_all range=[0x0-0x0) ts_ns=364735458551 debounce_ms=10
+[  365.074097] roguard: t_check seq=7743 src=local_all range=[0x0-0x0) ts_ns=364748594700 delta_from_flush_ns=13136149
+[  365.082841] roguard: t_flush seq=7744 src=local_all range=[0x0-0x0) ts_ns=364757337824 debounce_ms=10
+[  365.089577] [ex] replay: target_write ts_ns=364764075576 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  365.089589] [ex] replay: pte_restore ts_ns=364764088841 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  365.089736] roguard: t_flush seq=7745 src=local_all range=[0x0-0x0) ts_ns=364764232070 debounce_ms=10
+[  365.105743] roguard: t_check seq=7745 src=local_all range=[0x0-0x0) ts_ns=364780239923 delta_from_flush_ns=16007853
+---
+[  372.939573] roguard: t_flush seq=8157 src=local_all range=[0x0-0x0) ts_ns=372614068947 debounce_ms=10
+[  372.942136] roguard: t_flush seq=8158 src=local_all range=[0x0-0x0) ts_ns=372616632709 debounce_ms=10
+[  372.948478] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  372.958482] roguard: t_check seq=8158 src=local_all range=[0x0-0x0) ts_ns=372632980243 delta_from_flush_ns=16347534
+[  372.959056] roguard: t_flush seq=8159 src=local_all range=[0x0-0x0) ts_ns=372633553037 debounce_ms=10
+[  372.981623] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  372.992045] roguard: t_check seq=8159 src=local_all range=[0x0-0x0) ts_ns=372666543353 delta_from_flush_ns=32990316
+[  372.998787] roguard: t_flush seq=8160 src=local_all range=[0x0-0x0) ts_ns=372673283262 debounce_ms=10
+[  373.001325] [ex] replay: pte_write ts_ns=372675825051 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  373.007281] roguard: t_flush seq=8161 src=local_all range=[0x0-0x0) ts_ns=372681776792 debounce_ms=10
+[  373.010633] roguard: t_flush seq=8162 src=local_all range=[0x0-0x0) ts_ns=372685129657 debounce_ms=10
+[  373.010930] [ex] replay: target_write ts_ns=372685429950 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  373.010940] [ex] replay: pte_restore ts_ns=372685440244 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  373.025682] roguard: t_check seq=8162 src=local_all range=[0x0-0x0) ts_ns=372700180438 delta_from_flush_ns=15050781
+---
+[  381.098871] roguard: t_flush seq=8589 src=local_all range=[0x0-0x0) ts_ns=380773368105 debounce_ms=10
+[  381.101750] roguard: t_flush seq=8590 src=local_all range=[0x0-0x0) ts_ns=380776246238 debounce_ms=10
+[  381.106711] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  381.117850] roguard: t_check seq=8590 src=local_all range=[0x0-0x0) ts_ns=380792346580 delta_from_flush_ns=16100342
+[  381.120631] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  381.121914] roguard: t_flush seq=8591 src=local_all range=[0x0-0x0) ts_ns=380796410911 debounce_ms=10
+[  381.121943] roguard: t_flush seq=8592 src=local_all range=[0x0-0x0) ts_ns=380796439231 debounce_ms=10
+[  381.141720] roguard: t_check seq=8592 src=local_all range=[0x0-0x0) ts_ns=380816218528 delta_from_flush_ns=19779297
+[  381.142534] roguard: t_flush seq=8593 src=local_all range=[0x0-0x0) ts_ns=380817030540 debounce_ms=10
+[  381.153199] [ex] replay: pte_write ts_ns=380827698549 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  381.162931] roguard: detect seq=8592 src=local_all ts_ns=380837427553 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  381.181583] [ex] replay: target_write ts_ns=380856081769 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  381.183914] roguard: t_check seq=8593 src=local_all range=[0x0-0x0) ts_ns=380858411847 delta_from_flush_ns=41381307
+[  381.197991] [ex] replay: pte_restore ts_ns=380872491030 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---
+[  387.451997] roguard: t_flush seq=8689 src=local_all range=[0x0-0x0) ts_ns=387126492620 debounce_ms=10
+[  387.455129] roguard: t_flush seq=8690 src=local_all range=[0x0-0x0) ts_ns=387129625351 debounce_ms=10
+[  387.469709] roguard: t_check seq=8690 src=local_all range=[0x0-0x0) ts_ns=387144207138 delta_from_flush_ns=14581787
+[  387.471050] roguard: t_flush seq=8691 src=local_all range=[0x0-0x0) ts_ns=387145547348 debounce_ms=10
+[  387.479563] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  387.489830] roguard: t_check seq=8691 src=local_all range=[0x0-0x0) ts_ns=387164328028 delta_from_flush_ns=18780680
+[  387.491155] roguard: t_flush seq=8692 src=local_all range=[0x0-0x0) ts_ns=387165651637 debounce_ms=10
+[  387.499673] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  387.510513] roguard: t_check seq=8692 src=local_all range=[0x0-0x0) ts_ns=387185010645 delta_from_flush_ns=19359008
+[  387.519086] [ex] replay: pte_write ts_ns=387193585922 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  387.520620] roguard: t_flush seq=8693 src=local_all range=[0x0-0x0) ts_ns=387195113144 debounce_ms=10
+[  387.528297] roguard: t_flush seq=8694 src=local_all range=[0x0-0x0) ts_ns=387202794866 debounce_ms=10
+[  387.528555] [ex] replay: target_write ts_ns=387203055486 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  387.528564] [ex] replay: pte_restore ts_ns=387203064478 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  387.545658] roguard: t_check seq=8694 src=local_all range=[0x0-0x0) ts_ns=387220157170 delta_from_flush_ns=17362304
+---
+[  634.819616] roguard: t_flush seq=14918 src=local_all range=[0x0-0x0) ts_ns=634493979190 debounce_ms=10
+[  634.819640] roguard: t_flush seq=14919 src=local_all range=[0x0-0x0) ts_ns=634494002099 debounce_ms=10
+[  634.819653] roguard: t_flush seq=14920 src=local_all range=[0x0-0x0) ts_ns=634494016055 debounce_ms=10
+[  634.819671] roguard: t_flush seq=14921 src=local_all range=[0x0-0x0) ts_ns=634494033918 debounce_ms=10
+[  634.821480] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  634.821536] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  634.821547] [ex] replay: pte_write ts_ns=634495912621 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  634.831125] [ex] replay: target_write ts_ns=634505488996 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  634.833944] roguard: t_check seq=14921 src=local_all range=[0x0-0x0) ts_ns=634508307519 delta_from_flush_ns=14273601
+[  634.833977] roguard: detect seq=14921 src=local_all ts_ns=634508341780 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  634.854244] roguard: t_check seq=14921 src=local_all range=[0x0-0x0) ts_ns=634528607527 delta_from_flush_ns=34573609
+[  634.859910] [ex] replay: pte_restore ts_ns=634534275902 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---
+[  644.379980] roguard: t_flush seq=15035 src=local_all range=[0x0-0x0) ts_ns=644054342639 debounce_ms=10
+[  644.381803] roguard: t_flush seq=15036 src=local_all range=[0x0-0x0) ts_ns=644056166206 debounce_ms=10
+[  644.383263] roguard: t_flush seq=15037 src=local_all range=[0x0-0x0) ts_ns=644057626574 debounce_ms=10
+[  644.383566] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  644.383632] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  644.383640] [ex] replay: pte_write ts_ns=644058005725 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  644.393081] [ex] replay: target_write ts_ns=644067446032 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  644.404516] roguard: t_check seq=15037 src=local_all range=[0x0-0x0) ts_ns=644078878934 delta_from_flush_ns=21252360
+[  644.404598] roguard: t_flush seq=15038 src=local_all range=[0x0-0x0) ts_ns=644078960477 debounce_ms=10
+[  644.412921] [ex] replay: pte_restore ts_ns=644087286771 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  644.483846] roguard: t_check seq=15038 src=local_all range=[0x0-0x0) ts_ns=644158209175 delta_from_flush_ns=79248698
+---
+[  651.557531] roguard: t_flush seq=15407 src=local_all range=[0x0-0x0) ts_ns=651231894685 debounce_ms=10
+[  651.557853] roguard: t_flush seq=15408 src=local_all range=[0x0-0x0) ts_ns=651232216015 debounce_ms=10
+[  651.573779] roguard: t_check seq=15408 src=local_all range=[0x0-0x0) ts_ns=651248142732 delta_from_flush_ns=15926717
+[  651.589821] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  651.597070] roguard: t_check seq=15408 src=local_all range=[0x0-0x0) ts_ns=651271434521 delta_from_flush_ns=39218506
+[  651.598417] roguard: t_flush seq=15409 src=local_all range=[0x0-0x0) ts_ns=651272781200 debounce_ms=10
+[  651.598445] roguard: t_flush seq=15410 src=local_all range=[0x0-0x0) ts_ns=651272808381 debounce_ms=10
+[  651.605366] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  651.605373] [ex] replay: pte_write ts_ns=651279738923 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  651.615017] [ex] replay: target_write ts_ns=651289379019 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  651.620605] roguard: detect seq=15408 src=local_all ts_ns=651294969351 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  651.626941] [ex] replay: pte_restore ts_ns=651301306957 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  651.636662] roguard: t_check seq=15410 src=local_all range=[0x0-0x0) ts_ns=651311027416 delta_from_flush_ns=38219035
+---
+[  658.270498] roguard: t_flush seq=15495 src=local_all range=[0x0-0x0) ts_ns=657944860834 debounce_ms=10
+[  658.275268] roguard: t_flush seq=15496 src=local_all range=[0x0-0x0) ts_ns=657949630650 debounce_ms=10
+[  658.281548] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  658.286206] roguard: t_check seq=15496 src=local_all range=[0x0-0x0) ts_ns=657960569940 delta_from_flush_ns=10939290
+[  658.305840] roguard: t_check seq=15496 src=local_all range=[0x0-0x0) ts_ns=657980203852 delta_from_flush_ns=30573202
+[  658.305872] roguard: t_flush seq=15497 src=local_all range=[0x0-0x0) ts_ns=657980235915 debounce_ms=10
+[  658.307513] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  658.321956] roguard: t_check seq=15497 src=local_all range=[0x0-0x0) ts_ns=657996319696 delta_from_flush_ns=16083781
+[  658.321965] roguard: t_flush seq=15498 src=local_all range=[0x0-0x0) ts_ns=657996328648 debounce_ms=10
+[  658.329745] [ex] replay: pte_write ts_ns=658004110875 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  658.340292] roguard: detect seq=15497 src=local_all ts_ns=658014655878 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  658.359081] [ex] replay: target_write ts_ns=658033443354 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  658.361317] roguard: t_check seq=15498 src=local_all range=[0x0-0x0) ts_ns=658035682001 delta_from_flush_ns=39353353
+[  658.370374] [ex] replay: pte_restore ts_ns=658044740025 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---
+[  665.168727] roguard: t_flush seq=15590 src=local_all range=[0x0-0x0) ts_ns=664843090818 debounce_ms=10
+[  665.179271] roguard: t_flush seq=15591 src=local_all range=[0x0-0x0) ts_ns=664853633949 debounce_ms=10
+[  665.184094] roguard: t_flush seq=15592 src=local_all range=[0x0-0x0) ts_ns=664858457151 debounce_ms=10
+[  665.190013] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  665.198238] roguard: t_check seq=15592 src=local_all range=[0x0-0x0) ts_ns=664872601357 delta_from_flush_ns=14144206
+[  665.198463] roguard: t_flush seq=15593 src=local_all range=[0x0-0x0) ts_ns=664872825763 debounce_ms=10
+[  665.207834] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  665.207842] [ex] replay: pte_write ts_ns=664882208372 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  665.217456] [ex] replay: target_write ts_ns=664891817869 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  665.261784] roguard: detect seq=15592 src=local_all ts_ns=664936147621 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  665.262979] [ex] replay: pte_restore ts_ns=664937345131 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  665.273797] roguard: t_check seq=15593 src=local_all range=[0x0-0x0) ts_ns=664948162229 delta_from_flush_ns=75336466
+---
+[  673.377871] roguard: t_flush seq=15680 src=local_all range=[0x0-0x0) ts_ns=673052234499 debounce_ms=10
+[  673.393841] roguard: t_check seq=15680 src=local_all range=[0x0-0x0) ts_ns=673068204998 delta_from_flush_ns=15970499
+[  673.393864] roguard: t_flush seq=15681 src=local_all range=[0x0-0x0) ts_ns=673068228110 debounce_ms=10
+[  673.394625] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  673.394699] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  673.394706] [ex] replay: pte_write ts_ns=673069072715 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  673.404191] [ex] replay: target_write ts_ns=673078556357 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  673.408947] roguard: detect seq=15680 src=local_all ts_ns=673083311322 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  673.417907] [ex] replay: pte_restore ts_ns=673092273073 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  673.453745] roguard: t_check seq=15681 src=local_all range=[0x0-0x0) ts_ns=673128110557 delta_from_flush_ns=59882447
+---
+[  682.037856] roguard: t_flush seq=15778 src=local_all range=[0x0-0x0) ts_ns=681712219814 debounce_ms=10
+[  682.073046] roguard: t_check seq=15778 src=local_all range=[0x0-0x0) ts_ns=681747410569 delta_from_flush_ns=35190755
+[  682.073822] roguard: t_flush seq=15779 src=local_all range=[0x0-0x0) ts_ns=681748185756 debounce_ms=10
+[  682.074655] roguard: t_flush seq=15780 src=local_all range=[0x0-0x0) ts_ns=681749018276 debounce_ms=10
+[  682.082786] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  682.092395] roguard: t_check seq=15780 src=local_all range=[0x0-0x0) ts_ns=681766758673 delta_from_flush_ns=17740397
+[  682.093235] roguard: t_flush seq=15781 src=local_all range=[0x0-0x0) ts_ns=681767596685 debounce_ms=10
+[  682.102354] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  682.102361] [ex] replay: pte_write ts_ns=681776727097 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  682.112182] [ex] replay: target_write ts_ns=681786543259 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  682.122558] roguard: detect seq=15780 src=local_all ts_ns=681796922695 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  682.133384] [ex] replay: pte_restore ts_ns=681807750291 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  682.141893] roguard: t_check seq=15781 src=local_all range=[0x0-0x0) ts_ns=681816258062 delta_from_flush_ns=48661377
+---
+[  687.380963] roguard: t_flush seq=15868 src=local_all range=[0x0-0x0) ts_ns=687055326017 debounce_ms=10
+[  687.413904] roguard: t_check seq=15868 src=local_all range=[0x0-0x0) ts_ns=687088265959 delta_from_flush_ns=32939942
+[  687.413916] roguard: t_flush seq=15869 src=local_all range=[0x0-0x0) ts_ns=687088278939 debounce_ms=10
+[  687.420307] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  687.424948] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  687.429986] roguard: t_check seq=15869 src=local_all range=[0x0-0x0) ts_ns=687104349496 delta_from_flush_ns=16070557
+[  687.429995] roguard: t_flush seq=15870 src=local_all range=[0x0-0x0) ts_ns=687104358692 debounce_ms=10
+[  687.434369] [ex] replay: pte_write ts_ns=687108735157 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  687.471496] roguard: t_check seq=15870 src=local_all range=[0x0-0x0) ts_ns=687145859790 delta_from_flush_ns=41501098
+[  687.471744] roguard: t_flush seq=15871 src=local_all range=[0x0-0x0) ts_ns=687146106210 debounce_ms=10
+[  687.471770] roguard: t_flush seq=15872 src=local_all range=[0x0-0x0) ts_ns=687146132455 debounce_ms=10
+[  687.471793] roguard: t_flush seq=15873 src=local_all range=[0x0-0x0) ts_ns=687146155852 debounce_ms=10
+[  687.484340] roguard: detect seq=15870 src=local_all ts_ns=687158702482 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  687.491969] [ex] replay: target_write ts_ns=687166334807 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  687.491991] [ex] replay: pte_restore ts_ns=687166357064 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  687.550436] roguard: t_check seq=15873 src=local_all range=[0x0-0x0) ts_ns=687224797657 delta_from_flush_ns=78641805
+---
+[  695.947032] roguard: t_flush seq=15962 src=local_all range=[0x0-0x0) ts_ns=695621395276 debounce_ms=10
+[  695.949815] roguard: t_flush seq=15963 src=local_all range=[0x0-0x0) ts_ns=695624179212 debounce_ms=10
+[  695.963285] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  695.966188] roguard: t_check seq=15963 src=local_all range=[0x0-0x0) ts_ns=695640552828 delta_from_flush_ns=16373616
+[  695.981800] roguard: t_check seq=15963 src=local_all range=[0x0-0x0) ts_ns=695656164319 delta_from_flush_ns=31985107
+[  695.985868] roguard: t_flush seq=15964 src=local_all range=[0x0-0x0) ts_ns=695660232272 debounce_ms=10
+[  695.987374] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  696.001909] roguard: t_check seq=15964 src=local_all range=[0x0-0x0) ts_ns=695676273491 delta_from_flush_ns=16041219
+[  696.009034] [ex] replay: pte_write ts_ns=695683399834 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  696.010478] roguard: t_flush seq=15965 src=local_all range=[0x0-0x0) ts_ns=695684838961 debounce_ms=10
+[  696.018211] roguard: t_flush seq=15966 src=local_all range=[0x0-0x0) ts_ns=695692575574 debounce_ms=10
+[  696.018415] [ex] replay: target_write ts_ns=695692781181 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  696.018423] [ex] replay: pte_restore ts_ns=695692789848 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  696.033784] roguard: t_check seq=15966 src=local_all range=[0x0-0x0) ts_ns=695708148816 delta_from_flush_ns=15573242
+---
+[  703.884455] roguard: t_flush seq=16384 src=local_all range=[0x0-0x0) ts_ns=703558817196 debounce_ms=10
+[  703.885940] roguard: t_flush seq=16385 src=local_all range=[0x0-0x0) ts_ns=703560303320 debounce_ms=10
+[  703.897335] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  703.903550] roguard: t_check seq=16385 src=local_all range=[0x0-0x0) ts_ns=703577913550 delta_from_flush_ns=17610230
+[  703.912094] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  703.912102] [ex] replay: pte_write ts_ns=703586468400 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  703.921753] [ex] replay: target_write ts_ns=703596115617 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  703.933171] roguard: detect seq=16385 src=local_all ts_ns=703607534684 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  703.943212] [ex] replay: pte_restore ts_ns=703617578264 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  703.961483] roguard: t_check seq=16385 src=local_all range=[0x0-0x0) ts_ns=703635848039 delta_from_flush_ns=75544719
+---
+[  710.024226] roguard: t_flush seq=16476 src=local_all range=[0x0-0x0) ts_ns=709698588846 debounce_ms=10
+[  710.024689] roguard: t_flush seq=16477 src=local_all range=[0x0-0x0) ts_ns=709699051940 debounce_ms=10
+[  710.025910] roguard: t_flush seq=16478 src=local_all range=[0x0-0x0) ts_ns=709700273213 debounce_ms=10
+[  710.035496] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  710.041887] roguard: t_check seq=16478 src=local_all range=[0x0-0x0) ts_ns=709716252095 delta_from_flush_ns=15978882
+[  710.058276] roguard: t_check seq=16478 src=local_all range=[0x0-0x0) ts_ns=709732640197 delta_from_flush_ns=32366984
+[  710.065289] roguard: t_flush seq=16479 src=local_all range=[0x0-0x0) ts_ns=709739652363 debounce_ms=10
+[  710.065497] roguard: t_flush seq=16480 src=local_all range=[0x0-0x0) ts_ns=709739858703 debounce_ms=10
+[  710.066082] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  710.066092] [ex] replay: pte_write ts_ns=709740458068 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  710.073926] roguard: detect seq=16478 src=local_all ts_ns=709748289123 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  710.075738] [ex] replay: target_write ts_ns=709750103169 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  710.075758] [ex] replay: pte_restore ts_ns=709750124165 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  710.179112] roguard: t_check seq=16480 src=local_all range=[0x0-0x0) ts_ns=709853476908 delta_from_flush_ns=113618205
+---
+[  716.948655] roguard: t_flush seq=16616 src=local_all range=[0x0-0x0) ts_ns=716623018537 debounce_ms=10
+[  716.948678] roguard: t_flush seq=16617 src=local_all range=[0x0-0x0) ts_ns=716623041323 debounce_ms=10
+[  716.962822] roguard: t_check seq=16617 src=local_all range=[0x0-0x0) ts_ns=716637185936 delta_from_flush_ns=14144613
+[  716.974627] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  716.991837] roguard: t_check seq=16617 src=local_all range=[0x0-0x0) ts_ns=716666202741 delta_from_flush_ns=43161418
+[  716.998243] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  716.999477] roguard: t_flush seq=16618 src=local_all range=[0x0-0x0) ts_ns=716673840802 debounce_ms=10
+[  716.999506] roguard: t_flush seq=16619 src=local_all range=[0x0-0x0) ts_ns=716673870099 debounce_ms=10
+[  717.013795] roguard: t_check seq=16619 src=local_all range=[0x0-0x0) ts_ns=716688159406 delta_from_flush_ns=14289307
+[  717.015097] roguard: t_flush seq=16620 src=local_all range=[0x0-0x0) ts_ns=716689460635 debounce_ms=10
+[  717.018821] [ex] replay: pte_write ts_ns=716693187401 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  717.028852] roguard: detect seq=16619 src=local_all ts_ns=716703215273 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  717.049095] [ex] replay: target_write ts_ns=716723455793 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  717.050082] roguard: t_check seq=16620 src=local_all range=[0x0-0x0) ts_ns=716724447288 delta_from_flush_ns=34986653
+[  717.060017] [ex] replay: pte_restore ts_ns=716734383283 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---
+[  723.248774] roguard: t_flush seq=16718 src=local_all range=[0x0-0x0) ts_ns=722923137152 debounce_ms=10
+[  723.248789] roguard: t_flush seq=16719 src=local_all range=[0x0-0x0) ts_ns=722923151759 debounce_ms=10
+[  723.273778] roguard: t_check seq=16719 src=local_all range=[0x0-0x0) ts_ns=722948142726 delta_from_flush_ns=24990967
+[  723.274985] roguard: t_flush seq=16720 src=local_all range=[0x0-0x0) ts_ns=722949348333 debounce_ms=10
+[  723.275370] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  723.275404] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  723.275410] [ex] replay: pte_write ts_ns=722949776922 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  723.284885] [ex] replay: target_write ts_ns=722959248968 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  723.305723] roguard: detect seq=16719 src=local_all ts_ns=722980087062 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  723.308093] [ex] replay: pte_restore ts_ns=722982459336 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+[  723.317759] roguard: t_check seq=16720 src=local_all range=[0x0-0x0) ts_ns=722992124863 delta_from_flush_ns=42776530
+---
+[  729.547469] roguard: t_flush seq=16808 src=local_all range=[0x0-0x0) ts_ns=729221831328 debounce_ms=10
+[  729.549862] roguard: t_flush seq=16809 src=local_all range=[0x0-0x0) ts_ns=729224224598 debounce_ms=10
+[  729.565788] roguard: t_check seq=16809 src=local_all range=[0x0-0x0) ts_ns=729240151681 delta_from_flush_ns=15927083
+[  729.565876] roguard: t_flush seq=16810 src=local_all range=[0x0-0x0) ts_ns=729240238961 debounce_ms=10
+[  729.581311] [ex] TAG AAR              @ 0xffffff8001060640 : logical=0xff alloc=0xf0
+[  729.587179] roguard: t_check seq=16810 src=local_all range=[0x0-0x0) ts_ns=729261542306 delta_from_flush_ns=21303345
+[  729.587193] roguard: t_flush seq=16811 src=local_all range=[0x0-0x0) ts_ns=729261555408 debounce_ms=10
+[  729.597097] [ex] replay: saved_original cpu=8 target=0xffffffc009568aa9 value=0x00647274696e6900
+[  729.607367] roguard: t_check seq=16811 src=local_all range=[0x0-0x0) ts_ns=729281732288 delta_from_flush_ns=20176880
+[  729.607801] roguard: t_flush seq=16812 src=local_all range=[0x0-0x0) ts_ns=729282163644 debounce_ms=10
+[  729.629708] [ex] replay: pte_write ts_ns=729304074451 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 old=0x0060000081400781 new=0x0060000081400701 wait_us=8000
+[  729.637720] roguard: detect seq=16811 src=local_all ts_ns=729312084502 became writable: VA=0xffffffc009568000 level=2 leaf=0x0060000081400701
+[  729.656986] [ex] replay: target_write ts_ns=729331349883 cpu=8 target=0xffffffc009568aa9 len=8 data=DEADBEEF
+[  729.657890] roguard: t_check seq=16812 src=local_all range=[0x0-0x0) ts_ns=729332255604 delta_from_flush_ns=50091960
+[  729.673243] [ex] replay: pte_restore ts_ns=729347609730 cpu=8 target=0xffffffc009568aa9 pmd_va=0xffffff89488ff250 restored=0x0060000081400781
+---

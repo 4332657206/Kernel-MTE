@@ -1,0 +1,54 @@
+diff --git a/arch/arm64/Kconfig b/arch/arm64/Kconfig
+index de459a738458..a6886a86961a 100644
+--- a/arch/arm64/Kconfig
++++ b/arch/arm64/Kconfig
+@@ -244,6 +244,9 @@ config CLANG_SUPPORTS_DYNAMIC_FTRACE_WITH_REGS
+ 	depends on AS_IS_GNU || (AS_IS_LLVM && (LD_IS_LLD || LD_VERSION >= 23600))
+ 	select HAVE_DYNAMIC_FTRACE_WITH_REGS
+ 
++config ARM64_VMLINUX_ROGUARD
++	def_bool y
++
+ config GCC_SUPPORTS_DYNAMIC_FTRACE_WITH_REGS
+ 	def_bool CC_IS_GCC
+ 	depends on $(cc-option,-fpatchable-function-entry=2)
+diff --git a/arch/arm64/configs/gki_defconfig b/arch/arm64/configs/gki_defconfig
+index 99fe0c1c0815..16b7ea1a67d4 100644
+--- a/arch/arm64/configs/gki_defconfig
++++ b/arch/arm64/configs/gki_defconfig
+@@ -772,3 +772,26 @@ CONFIG_KUNIT=y
+ CONFIG_KUNIT_DEBUGFS=y
+ # CONFIG_KUNIT_DEFAULT_ENABLED is not set
+ # CONFIG_RUNTIME_TESTING_MENU is not set
++
++CONFIG_BLK_DEV_INITRD=y
++CONFIG_VIRTIO_PCI=y
++CONFIG_VIRTIO_BALLOON=y
++CONFIG_VIRTIO_BLK=y
++CONFIG_VIRTIO_NET=y
++CONFIG_9P_FS_SECURITY=y
++CONFIG_NET_9P=y
++CONFIG_NET_9P_VIRTIO=y
++CONFIG_NET_9P_DEBUG=y
++CONFIG_9P_FS=y
++CONFIG_9P_FS_POSIX_ACL=y
++CONFIG_HW_CONSOLE=y
++CONFIG_KGDB_SERIAL_CONSOLE=y
++CONFIG_KALLSYMS=y
++CONFIG_DEBUG_INFO=y
++CONFIG_DEVTMPFS=y
++CONFIG_DEVTMPFS_MOUNT=y
++CONFIG_KASAN=y
++CONFIG_KASAN_HW_TAGS=y
++CONFIG_GDB_SCRIPTS=y
++CONFIG_PTDUMP_DEBUGFS=y
++CONFIG_ARM64_VMLINUX_ROGUARD=y
+\ No newline at end of file
+diff --git a/build.config.gki b/build.config.gki
+index 4b931d9eb333..da87a30d24e8 100644
+--- a/build.config.gki
++++ b/build.config.gki
+@@ -1,2 +1,2 @@
+ DEFCONFIG=gki_defconfig
+-POST_DEFCONFIG_CMDS="check_defconfig"
++###POST_DEFCONFIG_CMDS="check_defconfig"

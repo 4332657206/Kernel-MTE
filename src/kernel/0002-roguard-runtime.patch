@@ -1,0 +1,712 @@
+diff --git a/arch/arm64/include/asm/roguard.h b/arch/arm64/include/asm/roguard.h
+new file mode 100644
+index 000000000000..1286fcc331d2
+--- /dev/null
++++ b/arch/arm64/include/asm/roguard.h
+@@ -0,0 +1,69 @@
++/* SPDX-License-Identifier: GPL-2.0-only */
++#ifndef __ASM_ARM64_ROGUARD_H
++#define __ASM_ARM64_ROGUARD_H
++
++#ifndef __ASSEMBLY__
++
++#ifdef CONFIG_ARM64_VMLINUX_ROGUARD
++#include <linux/jump_label.h>
++#include <linux/errno.h>
++
++extern struct static_key_false roguard_verify_key;
++extern struct static_key_false roguard_debug_key;
++
++#define ROGUARD_FLUSH_SRC_ALL       1U
++#define ROGUARD_FLUSH_SRC_RANGE     2U
++#define ROGUARD_FLUSH_SRC_LOCAL_ALL 3U
++
++/*
++ * Range flush notifications are filtered in the backend so that only flushes
++ * overlapping the monitored canary mapping schedule verification work.
++ */
++void __roguard_tlb_flush_notify_range(unsigned long start, unsigned long end);
++void __roguard_tlb_flush_notify_all(unsigned int src);
++void __roguard_tlb_flush_complete_range(unsigned long start, unsigned long end);
++void __roguard_tlb_flush_complete_all(unsigned int src);
++int roguard_rearm_for_test(void);
++
++static inline void roguard_tlb_flush_notify_range(unsigned long start,
++						  unsigned long end)
++{
++	if (static_branch_unlikely(&roguard_verify_key))
++		__roguard_tlb_flush_notify_range(start, end);
++}
++
++static inline void roguard_tlb_flush_notify_all(unsigned int src)
++{
++	if (static_branch_unlikely(&roguard_verify_key))
++		__roguard_tlb_flush_notify_all(src);
++}
++
++static inline void roguard_tlb_flush_complete_range(unsigned long start,
++						    unsigned long end)
++{
++	/* complete_* hooks only exist for optional BPF/ftrace timing. */
++	if (static_branch_unlikely(&roguard_debug_key))
++		__roguard_tlb_flush_complete_range(start, end);
++}
++
++static inline void roguard_tlb_flush_complete_all(unsigned int src)
++{
++	/* Keep the hot path free of extra call/ret unless debug tracing is on. */
++	if (static_branch_unlikely(&roguard_debug_key))
++		__roguard_tlb_flush_complete_all(src);
++}
++
++#else  /* !CONFIG_ARM64_VMLINUX_ROGUARD */
++
++static inline void roguard_tlb_flush_notify_range(unsigned long start,
++						  unsigned long end) { }
++static inline void roguard_tlb_flush_notify_all(unsigned int src) { }
++static inline void roguard_tlb_flush_complete_range(unsigned long start,
++						    unsigned long end) { }
++static inline void roguard_tlb_flush_complete_all(unsigned int src) { }
++static inline int roguard_rearm_for_test(void) { return -EOPNOTSUPP; }
++
++#endif /* CONFIG_ARM64_VMLINUX_ROGUARD */
++
++#endif /* __ASSEMBLY__ */
++#endif /* __ASM_ARM64_ROGUARD_H */
+diff --git a/arch/arm64/include/asm/tlbflush.h b/arch/arm64/include/asm/tlbflush.h
+index 412a3b9a3c25..2dec1f15c756 100644
+--- a/arch/arm64/include/asm/tlbflush.h
++++ b/arch/arm64/include/asm/tlbflush.h
+@@ -15,6 +15,7 @@
+ #include <linux/sched.h>
+ #include <asm/cputype.h>
+ #include <asm/mmu.h>
++#include <asm/roguard.h>
+ 
+ /*
+  * Raw TLBI operations.
+@@ -229,18 +230,28 @@ static inline unsigned long get_trans_granule(void)
+  */
+ static inline void local_flush_tlb_all(void)
+ {
++	/* Hot path: schedule verify only (no scan here) */
++	roguard_tlb_flush_notify_all(ROGUARD_FLUSH_SRC_LOCAL_ALL);
++	
+ 	dsb(nshst);
+ 	__tlbi(vmalle1);
+ 	dsb(nsh);
+ 	isb();
++
++	roguard_tlb_flush_complete_all(ROGUARD_FLUSH_SRC_LOCAL_ALL);
+ }
+ 
+ static inline void flush_tlb_all(void)
+ {
++	/* Hot path: schedule verify only (no scan here) */
++	roguard_tlb_flush_notify_all(ROGUARD_FLUSH_SRC_ALL);
++
+ 	dsb(ishst);
+ 	__tlbi(vmalle1is);
+ 	dsb(ish);
+ 	isb();
++
++	roguard_tlb_flush_complete_all(ROGUARD_FLUSH_SRC_ALL);
+ }
+ 
+ static inline void flush_tlb_mm(struct mm_struct *mm)
+@@ -374,6 +385,11 @@ static inline void flush_tlb_range(struct vm_area_struct *vma,
+ static inline void flush_tlb_kernel_range(unsigned long start, unsigned long end)
+ {
+ 	unsigned long addr;
++	unsigned long orig_start = start;
++	unsigned long orig_end = end;
++
++	/* Hot path: schedule verify only (no scan here) */
++	roguard_tlb_flush_notify_range(start, end);
+ 
+ 	if ((end - start) > (MAX_TLBI_OPS * PAGE_SIZE)) {
+ 		flush_tlb_all();
+@@ -388,6 +404,8 @@ static inline void flush_tlb_kernel_range(unsigned long start, unsigned long end
+ 		__tlbi(vaale1is, addr);
+ 	dsb(ish);
+ 	isb();
++
++	roguard_tlb_flush_complete_range(orig_start, orig_end);
+ }
+ 
+ /*
+diff --git a/arch/arm64/mm/pageattr.c b/arch/arm64/mm/pageattr.c
+index 715210cd2e72..0db397e00c81 100644
+--- a/arch/arm64/mm/pageattr.c
++++ b/arch/arm64/mm/pageattr.c
+@@ -13,6 +13,19 @@
+ #include <asm/tlbflush.h>
+ #include <asm/kfence.h>
+ 
++#ifdef CONFIG_ARM64_VMLINUX_ROGUARD
++#include <linux/bitops.h>
++#include <linux/errno.h>
++#include <linux/jiffies.h>
++#include <linux/prandom.h>
++#include <linux/string.h>
++#include <linux/workqueue.h>
++#include <linux/jump_label.h>
++#include <linux/roguard.h>
++#include <linux/atomic.h>
++#include <linux/timekeeping.h>
++#endif
++
+ struct page_change_data {
+ 	pgprot_t set_mask;
+ 	pgprot_t clear_mask;
+@@ -261,3 +274,504 @@ bool kernel_page_present(struct page *page)
+ 	ptep = pte_offset_kernel(pmdp, addr);
+ 	return pte_valid(READ_ONCE(*ptep));
+ }
++
++#ifdef CONFIG_ARM64_VMLINUX_ROGUARD
++
++/* Linker symbols used to identify vmlinux RO regions. */
++extern char _stext[], _etext[];
++extern char __start_rodata[], __end_rodata[];
++extern char __start_ro_after_init[], __end_ro_after_init[];
++
++/* Policy mode. */
++enum roguard_mode {
++	ROGUARD_MODE_OFF   = 0,
++	ROGUARD_MODE_WARN  = 1,
++	ROGUARD_MODE_PANIC = 2,
++};
++
++static enum roguard_mode roguard_mode __ro_after_init = ROGUARD_MODE_WARN;
++static bool roguard_debug __ro_after_init;
++
++static int __init roguard_setup(char *str)
++{
++	if (!str)
++		return 0;
++
++	if (!strcmp(str, "off"))
++		roguard_mode = ROGUARD_MODE_OFF;
++	else if (!strcmp(str, "warn"))
++		roguard_mode = ROGUARD_MODE_WARN;
++	else if (!strcmp(str, "panic"))
++		roguard_mode = ROGUARD_MODE_PANIC;
++
++	return 1;
++}
++__setup("roguard=", roguard_setup);
++
++static int __init roguard_debug_setup(char *str)
++{
++	bool enabled = true;
++
++	if (str && *str) {
++		if (kstrtobool(str, &enabled)) {
++			pr_warn("roguard: invalid roguard_debug=%s, keeping disabled\n",
++				str);
++			return 1;
++		}
++	}
++
++	roguard_debug = enabled;
++	return 1;
++}
++__setup("roguard_debug=", roguard_debug_setup);
++
++#ifdef CONFIG_STATIC_USERMODEHELPER
++extern const char roguard_static_umh_path[]; /* symbol defined in umh.c */
++#define ROGUARD_CANARY_PTR   CONFIG_STATIC_USERMODEHELPER_PATH
++#define ROGUARD_CANARY_NAME  CONFIG_STATIC_USERMODEHELPER_PATH
++#else
++/* Fallback when STATIC_USERMODEHELPER is unavailable. */
++static const char roguard_fallback_canary[] = "roguard-canary";
++#define ROGUARD_CANARY_PTR   (roguard_fallback_canary)
++#define ROGUARD_CANARY_NAME  "roguard-fallback"
++#endif
++
++static bool roguard_armed __read_mostly;
++
++#define ROGUARD_CANARY_MAX_PAGES 2
++
++struct roguard_leaf_cache {
++	unsigned long va;    /* page-aligned */
++	int level;           /* 1=PUD(1G) sect, 2=PMD(2M) sect, 3=PTE(4K) */
++		/* Leaf entry address; concrete type depends on the level. */
++	union {
++		pud_t *pudp;
++		pmd_t *pmdp;
++		pte_t *ptep;
++		void *leafp;
++	};
++
++		/* Store parent entry addresses/types for stale-pointer avoidance. */
++	pgd_t *pgdp;
++	p4d_t *p4dp;
++		pud_t *pud_tablep; /* Parent PUD when the leaf is below PUD-sect level. */
++		pmd_t *pmd_tablep; /* Parent PMD when the leaf is below PMD-sect level. */
++};
++
++static struct roguard_leaf_cache roguard_canary_cache[ROGUARD_CANARY_MAX_PAGES] __ro_after_init;
++static unsigned int roguard_canary_npages __ro_after_init;
++static unsigned long roguard_canary_start __ro_after_init;
++static unsigned long roguard_canary_end __ro_after_init;
++
++static int __init roguard_cache_one_page(unsigned long va, struct roguard_leaf_cache *c)
++{
++	pgd_t *pgdp;
++	p4d_t *p4dp;
++	pud_t *pudp;
++	pmd_t *pmdp;
++
++	c->va = va;
++
++	pgdp = pgd_offset_k(va);
++	if (pgd_none(READ_ONCE(*pgdp)))
++		return -EINVAL;
++
++	p4dp = p4d_offset(pgdp, va);
++	if (p4d_none(READ_ONCE(*p4dp)))
++		return -EINVAL;
++
++	pudp = pud_offset(p4dp, va);
++	if (pud_none(READ_ONCE(*pudp)))
++		return -EINVAL;
++
++	c->pgdp = pgdp;
++	c->p4dp = p4dp;
++
++	if (pud_sect(READ_ONCE(*pudp))) {
++		c->level = 1;
++		c->pudp = pudp;
++		return 0;
++	}
++
++	/* PUD is a table at this point. */
++	c->pud_tablep = pudp;
++
++	pmdp = pmd_offset(pudp, va);
++	if (pmd_none(READ_ONCE(*pmdp)))
++		return -EINVAL;
++
++	if (pmd_sect(READ_ONCE(*pmdp))) {
++		c->level = 2;
++		c->pmdp = pmdp;
++		return 0;
++	}
++
++	/* PMD is a table at this point. */
++	c->pmd_tablep = pmdp;
++
++	c->level = 3;
++	c->ptep = pte_offset_kernel(pmdp, va);
++	if (!c->ptep)
++		return -EINVAL;
++
++	return 0;
++}
++
++static void __init roguard_init_canary_cache(void)
++{
++	const char *p = ROGUARD_CANARY_PTR;
++	unsigned long start = round_down((unsigned long)p, PAGE_SIZE);
++	unsigned long end = round_up((unsigned long)p + strlen(p) + 1, PAGE_SIZE);
++	unsigned long va;
++	unsigned int idx = 0;
++
++	roguard_canary_start = start;
++	roguard_canary_end = end;
++
++	for (va = start; va < end && idx < ROGUARD_CANARY_MAX_PAGES; va += PAGE_SIZE) {
++		if (!roguard_cache_one_page(va, &roguard_canary_cache[idx]))
++			idx++;
++	}
++
++	roguard_canary_npages = idx;
++}
++
++static bool roguard_leaf_is_writable_fast(const struct roguard_leaf_cache *c, u64 *leaf_val, int *level)
++{
++	u64 v;
++
++	*level = c->level;
++
++	if (c->level == 1) {
++		v = pud_val(READ_ONCE(*c->pudp));
++	} else if (c->level == 2) {
++		v = pmd_val(READ_ONCE(*c->pmdp));
++	} else {
++		v = pte_val(READ_ONCE(*c->ptep));
++	}
++
++	*leaf_val = v;
++
++	/* write-enabled means the PTE_RDONLY bit is cleared. */
++	return !(v & PTE_RDONLY);
++}
++
++/*
++ * Determine whether the leaf entry (1G PUD / 2M PMD / 4K PTE)
++ * allows EL1 writes. On arm64, AP[2] set means RO.
++ *
++ * Returns true when the entry is write-enabled.
++ */
++static bool roguard_leaf_write_enabled(unsigned long addr, u64 *leaf_val, int *level)
++{
++	pgd_t *pgdp;
++	p4d_t *p4dp;
++	pud_t *pudp, pud;
++	pmd_t *pmdp, pmd;
++	pte_t *ptep, pte;
++	u64 v;
++
++	pgdp = pgd_offset_k(addr);
++	if (pgd_none(READ_ONCE(*pgdp)))
++		return false;
++
++	p4dp = p4d_offset(pgdp, addr);
++	if (p4d_none(READ_ONCE(*p4dp)))
++		return false;
++
++	pudp = pud_offset(p4dp, addr);
++	pud = READ_ONCE(*pudp);
++	if (pud_none(pud))
++		return false;
++
++	if (pud_sect(pud)) {
++		v = pud_val(pud);
++		if (leaf_val)
++			*leaf_val = v;
++		if (level)
++			*level = 1;
++		return !(v & PTE_RDONLY);
++	}
++
++	pmdp = pmd_offset(pudp, addr);
++	pmd = READ_ONCE(*pmdp);
++	if (pmd_none(pmd))
++		return false;
++
++	if (pmd_sect(pmd)) {
++		v = pmd_val(pmd);
++		if (leaf_val)
++			*leaf_val = v;
++		if (level)
++			*level = 2;
++		return !(v & PTE_RDONLY);
++	}
++
++	ptep = pte_offset_kernel(pmdp, addr);
++	pte = READ_ONCE(*ptep);
++	if (!pte_present(pte))
++		return false;
++
++	v = pte_val(pte);
++	if (leaf_val)
++		*leaf_val = v;
++	if (level)
++		*level = 3;
++
++	return !(v & PTE_RDONLY);
++}
++
++/* Confirm with a fresh page-table walk to avoid stale cached-leaf reads. */
++static bool roguard_leaf_is_writable_confirm(unsigned long va, u64 *leaf, int *level)
++{
++	return roguard_leaf_write_enabled(va, leaf, level);
++}
++
++
++/* Verify parameters, fixed after boot. */
++static unsigned int roguard_verify_debounce_ms __ro_after_init = 10;
++static unsigned long roguard_verify_debounce_jiffies __ro_after_init;
++
++/* Static key used to keep the flush hot path cheap. */
++DEFINE_STATIC_KEY_FALSE(roguard_verify_key);
++DEFINE_STATIC_KEY_FALSE(roguard_debug_key);
++
++/* Mask forwarded from flush notify to the verify worker. */
++static struct delayed_work roguard_verify_dwork;
++static atomic64_t roguard_verify_seq = ATOMIC64_INIT(0);
++static u64 roguard_last_flush_ns;
++static u64 roguard_last_check_ns;
++static u64 roguard_last_flush_seq;
++static unsigned int roguard_last_flush_src;
++static unsigned long roguard_last_flush_start;
++static unsigned long roguard_last_flush_end;
++
++static __always_inline bool roguard_trace_enabled(void)
++{
++	return static_branch_unlikely(&roguard_debug_key);
++}
++
++#define ROGUARD_DBG(fmt, ...)						\
++	do {								\
++		if (roguard_trace_enabled())				\
++			pr_info("roguard: " fmt, ##__VA_ARGS__);	\
++	} while (0)
++
++static const char *roguard_flush_src_name(unsigned int src)
++{
++	switch (src) {
++	case ROGUARD_FLUSH_SRC_ALL:
++		return "all";
++	case ROGUARD_FLUSH_SRC_RANGE:
++		return "range";
++	case ROGUARD_FLUSH_SRC_LOCAL_ALL:
++		return "local_all";
++	default:
++		return "unknown";
++	}
++}
++
++static void roguard_verify_workfn(struct work_struct *work)
++{
++	bool trace = roguard_trace_enabled();
++	unsigned int i;
++	u64 check_ns = 0;
++	u64 flush_ns = 0;
++	u64 seq = 0;
++	unsigned int src = 0;
++	unsigned long start = 0;
++	unsigned long end = 0;
++
++	if (trace) {
++		check_ns = ktime_get_ns();
++		flush_ns = READ_ONCE(roguard_last_flush_ns);
++		seq = READ_ONCE(roguard_last_flush_seq);
++		src = READ_ONCE(roguard_last_flush_src);
++		start = READ_ONCE(roguard_last_flush_start);
++		end = READ_ONCE(roguard_last_flush_end);
++
++		WRITE_ONCE(roguard_last_check_ns, check_ns);
++		ROGUARD_DBG("t_check seq=%llu src=%s range=[0x%lx-0x%lx) ts_ns=%llu delta_from_flush_ns=%llu\n",
++			    (unsigned long long)seq,
++			    roguard_flush_src_name(src),
++			    start, end,
++			    (unsigned long long)check_ns,
++			    (unsigned long long)(flush_ns ? (check_ns - flush_ns) : 0));
++	}
++
++	for (i = 0; i < roguard_canary_npages; i++) {
++		const struct roguard_leaf_cache *c = &roguard_canary_cache[i];
++		u64 leaf = 0, leaf2 = 0;
++		int level = 0, level2 = 0;
++
++		if (!roguard_leaf_is_writable_fast(c, &leaf, &level))
++			continue;
++
++			/* Confirm with one re-walk to avoid stale-pointer/race issues. */
++		if (!roguard_leaf_is_writable_confirm(c->va, &leaf2, &level2))
++			continue;
++
++		if (trace) {
++			u64 detect_ns = ktime_get_ns();
++
++			pr_warn_ratelimited("roguard: detect seq=%llu src=%s ts_ns=%llu became writable: VA=0x%lx level=%d leaf=0x%016llx\n",
++					    (unsigned long long)seq,
++					    roguard_flush_src_name(src),
++					    (unsigned long long)detect_ns,
++					    c->va, level2, leaf2);
++		} else {
++			pr_warn_ratelimited("roguard: became writable: VA=0x%lx level=%d leaf=0x%016llx\n",
++					    c->va, level2, leaf2);
++		}
++
++		if (roguard_mode == ROGUARD_MODE_PANIC)
++			panic("roguard: became writable (VA=0x%lx)\n", c->va);
++
++		WRITE_ONCE(roguard_armed, false);
++		if (trace) {
++			static_branch_disable(&roguard_debug_key);
++			trace = false;
++		}
++	}
++}
++
++/* Called from the flush hot path: schedule only, do not scan. */
++static void roguard_verify_schedule(unsigned long mask, unsigned int src,
++				    unsigned long start, unsigned long end)
++{
++	bool trace = roguard_trace_enabled();
++
++	if (unlikely(roguard_mode == ROGUARD_MODE_OFF))
++		return;
++	if (unlikely(!READ_ONCE(roguard_armed)))
++		return;
++	if (!mask)
++		return;
++
++	if (!delayed_work_pending(&roguard_verify_dwork)) {
++		if (trace) {
++			u64 flush_ns = ktime_get_ns();
++			u64 seq = atomic64_inc_return(&roguard_verify_seq);
++
++			WRITE_ONCE(roguard_last_flush_ns, flush_ns);
++			WRITE_ONCE(roguard_last_flush_seq, seq);
++			WRITE_ONCE(roguard_last_flush_src, src);
++			WRITE_ONCE(roguard_last_flush_start, start);
++			WRITE_ONCE(roguard_last_flush_end, end);
++			ROGUARD_DBG("t_flush seq=%llu src=%s range=[0x%lx-0x%lx) ts_ns=%llu debounce_ms=%u\n",
++				    (unsigned long long)seq,
++				    roguard_flush_src_name(src),
++				    start, end,
++				    (unsigned long long)flush_ns,
++				    roguard_verify_debounce_ms);
++		}
++		queue_delayed_work(system_unbound_wq, &roguard_verify_dwork,
++				   roguard_verify_debounce_jiffies);
++	}
++}
++
++/* Actual notify entry point invoked from tlbflush.h wrappers. */
++__visible noinline void __roguard_tlb_flush_notify_all(unsigned int src)
++{
++	roguard_verify_schedule(1, src, 0, 0);
++}
++
++static bool roguard_flush_range_hits_canary(unsigned long start, unsigned long end)
++{
++	unsigned long canary_start = READ_ONCE(roguard_canary_start);
++	unsigned long canary_end = READ_ONCE(roguard_canary_end);
++
++	if (!canary_start || !canary_end)
++		return false;
++
++	return start < canary_end && end > canary_start;
++}
++
++__visible noinline void __roguard_tlb_flush_notify_range(unsigned long start, unsigned long end)
++{
++	if (!roguard_flush_range_hits_canary(start, end))
++		return;
++
++	roguard_verify_schedule(1, ROGUARD_FLUSH_SRC_RANGE, start, end);
++}
++
++/*
++ * Keep completion wrappers effectively empty so BPF/ftrace can time the
++ * surrounding flush path without perturbing the hot path.
++ */
++__visible noinline void __roguard_tlb_flush_complete_all(unsigned int src)
++{
++	(void)src;
++	barrier();
++}
++
++__visible noinline void __roguard_tlb_flush_complete_range(unsigned long start, unsigned long end)
++{
++	(void)start;
++	(void)end;
++	barrier();
++}
++
++static int __init roguard_verify_init(void)
++{
++	if (roguard_mode == ROGUARD_MODE_OFF)
++		return 0;
++
++	roguard_init_canary_cache();
++	if (!roguard_canary_npages) {
++		pr_warn("roguard: canary cache init failed, disabled\n");
++		return 0;
++	}
++
++	INIT_DELAYED_WORK(&roguard_verify_dwork, roguard_verify_workfn);
++
++	roguard_verify_debounce_jiffies = msecs_to_jiffies(roguard_verify_debounce_ms);
++	if (!roguard_verify_debounce_jiffies)
++		roguard_verify_debounce_jiffies = 1;
++
++	pr_info("roguard: prepared (mode=%d debounce=%u ms), waiting for mark_readonly\n",
++		roguard_mode, roguard_verify_debounce_ms);
++
++	return 0;
++}
++late_initcall(roguard_verify_init);
++
++void roguard_mark_readonly_done(void)
++{
++	if (roguard_mode == ROGUARD_MODE_OFF)
++		return;
++
++	WRITE_ONCE(roguard_armed, true);
++
++	/* Notify remains active in the flush hot path from this point on. */
++	static_branch_enable(&roguard_verify_key);
++	if (roguard_debug && !roguard_trace_enabled())
++		static_branch_enable(&roguard_debug_key);
++
++	pr_info("roguard: ARMED after mark_readonly (mode=%d)\n", roguard_mode);
++
++	/* Optionally queue one immediate post-boot verification. */
++	roguard_verify_schedule(1, ROGUARD_FLUSH_SRC_ALL, 0, 0);
++}
++
++int roguard_rearm_for_test(void)
++{
++	if (roguard_mode == ROGUARD_MODE_OFF)
++		return -EOPNOTSUPP;
++
++	if (!roguard_canary_npages)
++		return -ENODEV;
++
++	WRITE_ONCE(roguard_armed, true);
++	if (roguard_debug && !roguard_trace_enabled())
++		static_branch_enable(&roguard_debug_key);
++	pr_info("roguard: re-armed by test helper (mode=%d)\n", roguard_mode);
++
++	/* Re-arming is immediately followed by a fresh verify request. */
++	roguard_verify_schedule(1, ROGUARD_FLUSH_SRC_ALL, 0, 0);
++	return 0;
++}
++EXPORT_SYMBOL_GPL(roguard_rearm_for_test);
++
++
++#endif /* CONFIG_ARM64_VMLINUX_ROGUARD */
+diff --git a/include/linux/roguard.h b/include/linux/roguard.h
+new file mode 100644
+index 000000000000..c84a2db66c5b
+--- /dev/null
++++ b/include/linux/roguard.h
+@@ -0,0 +1,12 @@
++/* SPDX-License-Identifier: GPL-2.0-only */
++#ifndef _LINUX_ROGUARD_H
++#define _LINUX_ROGUARD_H
++
++#ifdef CONFIG_ARM64_VMLINUX_ROGUARD
++void roguard_mark_readonly_done(void);
++#else
++static inline void roguard_mark_readonly_done(void) { }
++#endif
++
++#endif /* _LINUX_ROGUARD_H */
++
+diff --git a/init/main.c b/init/main.c
+index 676ddfd157db..6e99e2298063 100644
+--- a/init/main.c
++++ b/init/main.c
+@@ -110,6 +110,7 @@
+ 
+ #define CREATE_TRACE_POINTS
+ #include <trace/events/initcall.h>
++#include <linux/roguard.h>
+ 
+ static int kernel_init(void *);
+ 
+@@ -1520,6 +1521,7 @@ static int __ref kernel_init(void *unused)
+ 	exit_boot_config();
+ 	free_initmem();
+ 	mark_readonly();
++	roguard_mark_readonly_done();
+ 
+ 	/*
+ 	 * Kernel mappings are now finalized - update the userspace page-table
+@@ -1643,6 +1645,6 @@ static noinline void __init kernel_init_freeable(void)
+ 	 * rootfs is available now, try loading the public keys
+ 	 * and default modules
+ 	 */
+-
+ 	integrity_load_keys();
++
+ }
